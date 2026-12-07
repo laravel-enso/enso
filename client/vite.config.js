@@ -129,6 +129,7 @@ export default defineConfig(({ mode }) => {
                 ...libraryAliases(bulmaRoot, 'bulma'),
                 ...libraryAliases(pusherRoot, 'pusher-js'),
                 { find: '/images/', replacement: `${path.resolve(__dirname, '../resources/images')}/` },
+                { find: '@app', replacement: path.resolve(__dirname, 'src') },
                 { find: '@root', replacement: path.resolve(__dirname, 'src/js') },
                 { find: '@pages', replacement: path.resolve(__dirname, 'src/js/pages') },
                 { find: '@components', replacement: path.resolve(__dirname, 'src/js/components') },
@@ -181,8 +182,6 @@ export default defineConfig(({ mode }) => {
         },
         optimizeDeps: {
             include: [
-                'highlight.js',
-                'tiny-emitter/instance',
                 'vuedraggable',
             ],
             exclude: ensoPackages,

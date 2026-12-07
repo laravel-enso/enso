@@ -1,5 +1,162 @@
 # Laravel Enso's Changelog
 
+## 9.1.0
+
+Laravel Enso 9.1.0 adds administrative log filtering, expands the import and export workflows, and introduces a shared mail design system. The SPA now loads its styles through the Enso layouts, with shared typography tokens for application branding. The image pipeline uses Laravel's native image service and serves default avatars as SVGs.
+
+### Laravel 13 Compatibility
+
+The boilerplate requires PHP 8.3 or later and Laravel 13.20 or later. Its lockfile resolves Laravel 13.45.0, Core 12.2.24, Image Transformer 2.6.1 and Avatars 4.6.0 against PHP 8.3. The client uses Node 20.19 or later on the Node 20 line, with Vue 3.5, Pinia 3, Vite 7 and Bulma 1.
+
+### Recommendations for Upgrading to Laravel 13
+
+Use the compatible Forms 5.x backend, Forms 4.x frontend and WYSIWYG 3.x lines when updating a 9.0.0 application. The boilerplate resolves these to 5.2.2, 4.2.3 and 3.2.2, respectively. Forms backend 10, Forms frontend 5 and WYSIWYG 4 require a separate compatibility review. Calendar still requires backend Forms `^5.0`, and UI, Auth, Users and Companies still target frontend Forms `^4.1`.
+
+### Front-end
+
+#### ui
+
+- Moved shared styling and application branding into the Auth, Home and Default layout entrypoints. Kept shared control states in UI and exposed `--enso-font-ui` and `--enso-font-content` for application typography.
+- Added `System > Logins` with user, role and datetime filters. Limited the user selector to the chosen role.
+- Preserved empty arrays in the Axios params serializer, prevented duplicate application bootstrap, and replaced the global emitter with a local implementation of the same event API.
+- Updated the Sentry adapter to the Sentry 10 browser tracing integration and switched shared date handling to public date-fns 4 entrypoints.
+
+#### themes
+
+- Added responsive margin and padding helpers for Bulma breakpoints, distinguished hover and focus borders, and refined dark surfaces and shared settings controls.
+
+#### auth
+
+- Added an Auth stylesheet for guest pages in light and dark themes and replaced `zxcvbn` with a lightweight password meter.
+
+#### action-logger, api and audit
+
+- Added role filtering to Action Logs, API Logs and Audit. Added user filtering to Audit and scoped user options to the selected role in the log filters that support it.
+- Added the API Logs page with user, role, direction, method, permission and datetime filters. Made method and direction tags select their filters directly.
+- Made Action Logs permission tags select the corresponding filter and colored HTTP methods by action.
+
+#### forms, tabs and bookmarks
+
+- Added readonly forms and forwarded select field slots to the underlying select, including option rendering slots.
+- Loaded `@enso-ui/wysiwyg` asynchronously when a rich-text field enters edit mode. Added per-field editor selection with TinyMCE as the default and Trix as an option.
+- Added controlled Tabs state through `v-model` and moved visual modifiers to Bulma classes. Persisted form tabs in the `tab` route query and restored the saved tab when opening a bookmark.
+
+#### filters, select and tables
+
+- Added `RadioFilter`, adjusted filter active states and made mobile date presets scroll horizontally.
+- Resolved externally assigned values against server-side select options and stabilized overlapping option requests. Aligned select and dropdown sizing and control states with Bulma.
+- Refined table header, search and filter controls and restored the shared loader for in-table loading.
+
+#### card, loader, charts and pagination
+
+- Made `loading` the Card loading prop and let CardHeader inherit collapsibility from its parent. Updated chart cards to use the same contract.
+- Refreshed the Loader spinner and moved sizing and color to Bulma classes.
+- Registered the Chart.js components used by Enso and improved InfoPanel number formatting and label overflow.
+- Used `nav.pagination` as the pagination root and separated its inner controls.
+
+#### notifications, quick-view and uploader
+
+- Supported named Vue Router destinations in notifications and replaced the favicon badge dependency.
+- Added Escape and an explicit close control to Quick View and positioned the panel using the shared bookmarks height.
+- Handled uploader network errors so the upload can leave its pending state and report the failure.
+
+#### users, menus and directives
+
+- Refreshed the displayed avatar after an upload and added a logout action to the mobile profile menu.
+- Extracted reusable menu item styles and allowed `v-focus` to be enabled conditionally.
+
+#### files, documents, companies, logs and how-to
+
+- Reused shared menu and item styles in the file browser and document list and improved the mobile file layout. Removed the embedded documents panel from company edit.
+- Replaced `highlight.js` in the log viewer with lightweight Laravel log highlighting rendered through text bindings and removed the optional `v-hljs` directive.
+- Replaced Video.js with the browser's native video player in How To.
+
+#### google
+
+- Updated the Google integration settings form, which renders the backend-defined Map ID field.
+
+### Back-end
+
+#### core, users and action-logger
+
+- Added the login history table with role, user and datetime filtering, Excel export and an upgrade to index `logins.created_at` on existing installations.
+- Added a dedicated, customizable set-password notification for newly created users. Manual password resets continued to use the reset notification, with the same reset endpoint and token broker for both flows.
+- Added the delete action to the user edit form and guarded cached permission checks.
+- Removed Core's dependency on `history-tracker` and moved password email previews into Core.
+- Updated Action Logs to default to the newest datetime, display the resolved permission in place of the raw route column, show durations to three decimal places and support role filtering.
+- Converted stored Action Logs HTTP methods to enum values and indexed queries by method, user and creation datetime.
+
+#### api and audit
+
+- Added API Logs with role filtering and converted API log methods to the native `Method` enum. Replaced `Calls` and `api_logs.type` with `Direction` and `api_logs.direction`, with upgrades for existing log records.
+- Added optional SOAP endpoints using PHP's SOAP extension and kept HTTP endpoints on Laravel's HTTP client. Added native HTTP request options, accepted all 2xx responses and retried connection failures for endpoints that opt in to retries.
+- Added configurable API error recipients through `API_ERROR_NOTIFICATION_USER_IDS`, defaulting to active administrators.
+- Added actor-role filtering to Audit.
+
+#### data-import
+
+- Added deferred start for uploaded and attached files using `startNow: false`, explicit support for application-owned finalization through `finalizesExternally()`, and `SyncImport` for synchronous processing.
+- Ran each row in a transaction on the import model's database connection. Failed row writes roll back before the error is recorded, and processing can continue with subsequent rows.
+- Exposed `templateErrors()` to custom row validators so they can skip checks that depend on inputs that already failed template validation.
+- Added confirmation messages to import actions and linked imported files in completion emails.
+
+#### data-export and tables
+
+- Added the `Retained` export status and excluded retained exports from expiry. Linked export files from completion emails.
+- Added adaptive Excel chunking for sparse and dense ID ranges. Data Export supports `CustomChunkSize`, and table exports use their own `CustomExportChunk` contract.
+- Added `disableImplicitSorting` for table display while retaining explicit, builder-defined and export ordering behavior. Computed table totals in a single query and added support for array values in Excel exports.
+- Preserved export filenames across locales, timestamped table Excel exports and fixed JSON request filter handling.
+
+#### image-transformer and avatars
+
+- Moved Image Transformer to Laravel 13.20's native image service and Intervention Image 4. Added `upscaleTo()` and `toJpeg()`, preserved the default encoding quality and kept chained resizes in a single pipeline.
+- Replaced generated initials JPEGs with SVGs served on request, preserving the avatar endpoint, remote avatars and stored uploads during normal requests. Added `enso.avatars.background` and the repeatable `LegacyAvatars` upgrade.
+
+#### mails
+
+- Introduced `laravel-enso/mails` with shared Markdown layouts (`mail::message` and `mail::message-wide`), MJML-based Blade components, brand tokens and a preview catalog. Migrated framework notifications for passwords, comments, calendar, tasks, imports, exports and API errors to the shared mail system.
+
+#### forms, localisation, filters and helpers
+
+- Added the `editor` metadata key for WYSIWYG fields in Forms templates.
+- Extended `enso:localisation:scan` to discover selectable enum labels and values from models implementing `TranslatableAttributes`. Registered measurement units, categories and tutorial fields through their model packages.
+- Made invalid intervals return the standard Enso UI exception by default. Added `ui: false` for callers that need the native interval exception.
+- Improved chunk window thresholds for larger datasets. Added `GuardRelationLoad` for resource relations that must be loaded and deprecated `FiltersRequest`, `MapsRequestKeys` and `InCents`.
+
+#### calendar, tasks, countries and roles
+
+- Prevented overlapping runs of the scheduled calendar and task reminders.
+- Exposed citizenship translations and added application role seeding support and role permission caching.
+
+#### addresses, algolia, facebook and meili-search
+
+- Improved the address display label and corrected the postcodes upgrade.
+- Fixed creation of the integration settings record in Algolia, Facebook and MeiliSearch.
+
+#### cnp-validator, google and pdf
+
+- Registered the `cnp` string validation rule for Romanian personal identification numbers and improved its validation message.
+- Added Google Maps Map ID to stored integration settings and exposed it as `mapId` for consuming clients. Prioritized the upgrade that restores settings columns for existing installations.
+- Added image watermarking for existing PDF pages.
+
+### Upgrade Steps
+
+1. Confirm PHP 8.3 or later, Node 20.19 or later on the Node 20 line, and backups for the application's database and file storage. Before any Enso upgrade command, inventory avatars whose `url` is null, whose related file has MIME `image/jpeg` and whose file type points to the Avatar model. Among these, select entries with `original_name` exactly `avatar.<user_id>.jpg`. Back up the matching file contents and record their avatar, user and file IDs and storage paths. Review manually uploaded JPEGs with the same name and keep any intended uploads outside the cleanup criteria before proceeding. `LegacyAvatars` unlinks and deletes every match.
+2. Set `laravel/framework` to `^13.20` and update the compatible Enso dependency set. Resolve the full Composer graph for PHP 8.3 if that is the supported floor. Install Image Transformer `^2.6` and Avatars `^4.6` through their owning dependencies or direct constraints already in the app. Remove a direct `intervention/image-laravel` requirement where it only served Enso and move any remaining direct image integration to Laravel's native service. Update Core, Users, Action Logger and Mails together.
+3. Refresh compatible frontend dependencies and the Yarn lockfile. Install `@enso-ui/action-logger` where Action Logger is enabled. Align `@sentry/vue` and `@sentry/browser` with the UI 7.2 peer versions and remove the obsolete `@sentry/tracing` dependency if the application has no remaining consumers. Update custom Sentry initialization to the Sentry 10 integration API.
+4. Check published configuration and local entrypoints. Add `scan.enums` and `scan.models` to any published Localisation config. Remove legacy published Markdown `mail` views and the old theme override, preserving any deliberate customization through compatible overrides or Mails tokens. Confirm Auth, Home and Default import their layout styles and resolve `@app/sass/app` before removing a global SPA style import. Keep application branding in that stylesheet. If a separate root Vite build also includes the Enso entrypoint, remove the duplicate input. Convert local Tabs styling props to Bulma classes, Card `overlay` to `loading`, and Loader size and color props to Bulma classes where used.
+5. Apply the steps for installed integrations.
+   - **API**. Upgrade `laravel-enso/api`, `@enso-ui/api` and installed endpoint packages together. Use releases that implement the new `Endpoint` contract, including `sunrise-sunset` 1.0.4 or later when installed. Return `LaravelEnso\Api\Enums\Method` from custom `Endpoint::method()` implementations (for example `Method::GET`). Replace `Calls` with `Direction`, update queries and reports from `api_logs.type` to `api_logs.direction`, and use the singular `apiLogMethod` frontend enum key. The upgrade converts stored methods to enum integers and renames the direction column. Recheck custom endpoints, logging and reports once it has run. Enable PHP's SOAP extension when deploying SOAP endpoints.
+   - **Audit**. Upgrade the backend and frontend together to enable the actor-role filter.
+6. With the new dependency set and the relevant application changes in place, run `php artisan enso:upgrade --before-migration` on existing installations, then `php artisan migrate` and `php artisan enso:upgrade`. Update custom Action Logs queries that compare stored methods to strings to handle enum values. Run `php artisan enso:tables:clear` where table template caching is enabled. Verify the upgrade status, log routes and filters, stored avatars, and the SPA build before serving traffic.
+
+### Optional Steps
+
+- Customize SVG fallback colors with `enso.avatars.background`. The old Laravolt background palette does not apply to SVG fallbacks.
+- Preview the mail components and password emails with `php artisan enso:mails:preview` or `/enso-mails-preview`. Set logos, colors and footer content through `config/enso/mails.php` when custom branding is needed.
+- Run `php artisan enso:localisation:scan` to review the newly discovered translations. Upgrade the optional model-owner packages where their database values should be scanned.
+- Replace deprecated request helpers with `$request->safe()->except(...)` and `ToSnakeCase`, and replace `InCents` with explicit casts or accessors as local code is updated.
+
 ## 9.0.0
 
 This release focuses on bringing the Laravel Enso ecosystem up to date across the full stack: Laravel 13 and PHP 8.3+ on the backend, and a modern Vue 3.5 / Vite 7 / Pinia runtime on the frontend.

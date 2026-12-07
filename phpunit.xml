@@ -17,7 +17,6 @@
             <directory suffix="Test.php">./vendor/laravel-enso/forms/tests</directory>
             <directory suffix="Test.php">./vendor/laravel-enso/google/tests</directory>
             <directory suffix="Test.php">./vendor/laravel-enso/helpers/tests</directory>
-            <directory suffix="Test.php">./vendor/laravel-enso/history-tracker/tests</directory>
             <directory suffix="Test.php">./vendor/laravel-enso/how-to/tests</directory>
             <directory suffix="Test.php">./vendor/laravel-enso/impersonate/tests</directory>
             <directory suffix="Test.php">./vendor/laravel-enso/io/tests</directory>

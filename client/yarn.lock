@@ -19,11 +19,6 @@
   dependencies:
     "@babel/types" "^7.29.0"
 
-"@babel/runtime@^7.11.2", "@babel/runtime@^7.12.5", "@babel/runtime@^7.21.0", "@babel/runtime@^7.5.5":
-  version "7.29.2"
-  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.2.tgz#9a6e2d05f4b6692e1801cd4fb176ad823930ed5e"
-  integrity sha512-JiDShH45zKHWyGe4ZNVRrCjBz8Nh9TMmZG1kh4QTK8hCBTWBi8Da+i7s1fJw7/lYpM4ccepSNfqzZ/QvABBi5g==
-
 "@babel/types@^7.29.0":
   version "7.29.0"
   resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.0.tgz#9f5b1e838c446e72cf3cd4b918152b8c605e37c7"
@@ -33,38 +28,45 @@
     "@babel/helper-validator-identifier" "^7.28.5"
 
 "@enso-ui/accessories@^5.0.3":
-  version "5.0.3"
-  resolved "https://registry.yarnpkg.com/@enso-ui/accessories/-/accessories-5.0.3.tgz#610d9eb2c3e40668e097a9501d3e9e92f23f88a8"
-  integrity sha512-Gxcw3TquU5l0Tu8j1rkcPDlaKhool2J3JrUmz92/cG61Ts4JOSsJPgAO/5Eoua3+VEQDIaqVOxNBhExvCjVDTA==
+  version "5.0.4"
+  resolved "https://registry.npmjs.org/@enso-ui/accessories/-/accessories-5.0.4.tgz#b86bd438b0d33d88d90b08a1e4c942e33d77bc2f"
+  integrity sha512-/F7MtNVu8Q3tA1hsMfrPfU5qdB/RQVbT6pwEqaKhTvZJOf8cpz6QPXp1HqoiHTo0nUAQysa/9Qjhr9nQVfoUag==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
+    "@fortawesome/vue-fontawesome" "3.1.3"
+
+"@enso-ui/action-logger@^1.1.2":
+  version "1.1.2"
+  resolved "https://registry.npmjs.org/@enso-ui/action-logger/-/action-logger-1.1.2.tgz#19c6782d62166bea307571d4747cd7f04f5488b5"
+  integrity sha512-AlkacO5kyH6JI1cZVJG1U0JE5QKFTkCyy4pfQgBeQX/aVRGLQmSrFuLbnQaWqaHjCHba1h+M8rgdJMbeky8U+A==
+  dependencies:
+    "@fortawesome/fontawesome-svg-core" "^7.2.0"
+    "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
 
 "@enso-ui/addresses@^3.2.4":
-  version "3.2.8"
-  resolved "https://registry.yarnpkg.com/@enso-ui/addresses/-/addresses-3.2.8.tgz#27997cd87606a1aa8e274f171fe4c15e8feeafd7"
-  integrity sha512-xpxA2+KVPYQxFQ4EKnYry6mw6i3oSWi5+KLATxRjG/UrucnXe8AoZrT5MABZsq/ZZQyAhL8r2Wxve0GlwqPc2A==
+  version "3.2.9"
+  resolved "https://registry.npmjs.org/@enso-ui/addresses/-/addresses-3.2.9.tgz#bd279fb87992a9adbef419a78ab6e073598e04d4"
+  integrity sha512-iRdEBIikFDk5Rn7yRwvuC6q/uVisBLD+nCelN4B5e8qKv2smTQU5k2oob5YhIv+92xXHFDnayvgCgVVO/dglrQ==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    lodash "^4.17.10"
     v-tooltip "^4.0.0-beta.2"
 
 "@enso-ui/auth@^3.1.9":
-  version "3.1.13"
-  resolved "https://registry.yarnpkg.com/@enso-ui/auth/-/auth-3.1.13.tgz#e225e3854bbc74b6aae1952d2bffe0b92e661560"
-  integrity sha512-y1+KkSgGeuF9IzdwMx5iuzonuDAyzR2c29718jve4aQqnejGKLweDO/Xq6nBp+4quTE9tia4xPUxP4KLgt50ew==
+  version "3.1.24"
+  resolved "https://registry.npmjs.org/@enso-ui/auth/-/auth-3.1.24.tgz#b981c92a32f170a9324d18096a6614c228f32a12"
+  integrity sha512-TS3LSJ/9iDlBSFHhTIs0+0/aR+u0xn/Y/subJZ2olFr8hNuUYzY19W545zw8D7kZP0oUcKUZeRh7RyrXNBCDgQ==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    zxcvbn "^4.4.2"
 
 "@enso-ui/bookmarks@^3.1.4":
-  version "3.1.11"
-  resolved "https://registry.yarnpkg.com/@enso-ui/bookmarks/-/bookmarks-3.1.11.tgz#6753cc02509ac0a27bb69bdde1439f8f699e0e6f"
-  integrity sha512-q2UggM+KAljT3hn6eIV9oIBl9TobrcEK/WjZn4b3ZezBj23G8e4MgBUsZxmcsJNIwf/gsmQR0l8QLgN4XjhI/g==
+  version "3.1.16"
+  resolved "https://registry.npmjs.org/@enso-ui/bookmarks/-/bookmarks-3.1.16.tgz#b5705ada14c6a7ba5be780875d1abf5f09ef6c8d"
+  integrity sha512-QWxfibpmV2qA94mKH3SYsisHgTrcfQUfwPvagFwrP9Wqz5L1Cyh3ZbV3oyTwgvh6RyO+nfq4iPzD/DtPrs3iRQ==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
@@ -72,9 +74,9 @@
     vuedraggable "^4.1.0"
 
 "@enso-ui/calendar@^5.1.3":
-  version "5.1.6"
-  resolved "https://registry.yarnpkg.com/@enso-ui/calendar/-/calendar-5.1.6.tgz#bc9c7a5d661522451b7bf498cc4453c66a9db890"
-  integrity sha512-l0h55owRsnVD3dI79caJz+41BLRa2zKvszNa9tmvxVA/KNafOSmlQW+2lx3CjvbwNcvHwOstuhPcw10Vo0XmRQ==
+  version "5.1.10"
+  resolved "https://registry.npmjs.org/@enso-ui/calendar/-/calendar-5.1.10.tgz#375dabada90ef9e13c735a97d2939207f6ea12aa"
+  integrity sha512-jus8fOQXiuZ6Fzw/E2E2ExH+vfzJxCteyQCYXW5knv40reEbVYuKpaU8MHd/G9LW4gz8L5YTft1qoG0Rk3RHEQ==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
@@ -82,18 +84,18 @@
     vue-cal "^4.10.0"
 
 "@enso-ui/card@^4.0.3":
-  version "4.0.7"
-  resolved "https://registry.yarnpkg.com/@enso-ui/card/-/card-4.0.7.tgz#0ce8c70bcc16e2ca3884946670802d63c927bc68"
-  integrity sha512-h1X8sOIdPp13qgYvwyHap+H878j0ps9XLgS4S+bx4Llu8IYZ3krYLHszrrL5aJqM08RiZg5y4nrLgBjZNJ2RzA==
+  version "4.1.1"
+  resolved "https://registry.npmjs.org/@enso-ui/card/-/card-4.1.1.tgz#f7528788cf4a9fc416280886c8afc484d008dbcd"
+  integrity sha512-DbCdkY/ENOak+PaTgCdV+cp229qvfPVsY4N7E7BgU6Dk0fHmdCo7CTe54NvgofcDhxzYZIDrLgJdjOZnzUk1Uw==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
 
 "@enso-ui/charts@^5.0.3":
-  version "5.0.8"
-  resolved "https://registry.yarnpkg.com/@enso-ui/charts/-/charts-5.0.8.tgz#f93489d3e76f3d9b2933fd1ad1c26ca1fec6cce5"
-  integrity sha512-gsZTXFPebrpitn+nliMgSEqR2GkTUTGg3pabxJX72G+bo3mYZUqt+byrKcNYBRNpraJcyG44UnqAirxZVtCFOA==
+  version "5.0.17"
+  resolved "https://registry.npmjs.org/@enso-ui/charts/-/charts-5.0.17.tgz#04db4b0e2ae9bf048c33e0b78b02a55e0bcb9abf"
+  integrity sha512-5vfPEXgYwEvupcjzsP9L2VYM+rgFQd0tHEN6UNt7+udFhbT1W+GtqBqy2m5Et0aV//oPSeLKd+3nBzAN3w42sw==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
@@ -103,9 +105,9 @@
     chartjs-plugin-datalabels "^2.0.0"
 
 "@enso-ui/checkbox@^4.0.3":
-  version "4.0.5"
-  resolved "https://registry.yarnpkg.com/@enso-ui/checkbox/-/checkbox-4.0.5.tgz#2947fe6af6242a7497e016a92d46cb6347b16dda"
-  integrity sha512-uut0mWPOHzhLoqha3M9aSsqsm2jqSvWExbTBwo+sQfLsAWGjV/mTnQZfVaEzp0GwY/u1aYvkExAIU3udU/Mj1Q==
+  version "4.0.6"
+  resolved "https://registry.npmjs.org/@enso-ui/checkbox/-/checkbox-4.0.6.tgz#398dbe14b3860caf9e77cb73d939df8e0388a17f"
+  integrity sha512-iEmLvW4dIXd5tg3GwFSXDs3vYRVOIHqu88BqUTdgTzvDfYyKcdSOMRA3HnnSRSGSpw8sVh5vrvktL4TGRJIfVg==
 
 "@enso-ui/clipboard@^3.1.1":
   version "3.1.1"
@@ -113,20 +115,20 @@
   integrity sha512-O4yTGXyGffi/DgDcOZzR/aVgSRN5sqdHWwmfQO0UadL56PlT8YY9VBLcN+QaIXCWQaPCZl/cmWLIKVcoWF57OQ==
 
 "@enso-ui/comments@^4.2.5":
-  version "4.2.8"
-  resolved "https://registry.yarnpkg.com/@enso-ui/comments/-/comments-4.2.8.tgz#0de12760bf85aa52879ec2e4b25090a4f33348be"
-  integrity sha512-74sU3uJ8NM3Zh/FHkVGhGydK3GLvN1mDxgJyIi2p4cQ6Os8DlKe6JhrwpBEuAbIpgfQ0bGxgzcfvg4X+OGzFaQ==
+  version "4.2.11"
+  resolved "https://registry.npmjs.org/@enso-ui/comments/-/comments-4.2.11.tgz#5f183616ba092532cfc28160556cae6f2c2fb0de"
+  integrity sha512-jl86HzJ2Bg9cSzZA6IkVgc+VZ4/mY7IJw6lCT6snBIsrlZJHKJRXUg/grXXRruut3VK9VLMO+C8HRil7jGsALA==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    lodash "^4.17.10"
+    lodash-es "^4.18.1"
     textarea-caret "^3.1.0"
 
 "@enso-ui/companies@^5.1.3":
-  version "5.1.7"
-  resolved "https://registry.yarnpkg.com/@enso-ui/companies/-/companies-5.1.7.tgz#4e3ba1caae30adea26c5b5e870939ecf2cba3cbc"
-  integrity sha512-WJ7kIZ+MZclyBKO2QIIQkVpx//K7O7AxpBneUGFSlEtJbh0/00VzYS48Yd4XEzpXC17d60RSm2D44NXgVCMpBg==
+  version "5.2.1"
+  resolved "https://registry.npmjs.org/@enso-ui/companies/-/companies-5.2.1.tgz#1ec0c981b8f0ac7b11a3982e5608d06bab971b69"
+  integrity sha512-Sg4XL8kBF7oAlZX8GjL3eQu9oLavMNwp8iAo65fI8WlvDAuRzNzts2bqsgzLgQTzW1CWeTUFKc21PdSxTmZEKQ==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
@@ -143,20 +145,20 @@
     v-tooltip "^4.0.0-beta.2"
 
 "@enso-ui/data-import@^5.6.3":
-  version "5.6.8"
-  resolved "https://registry.yarnpkg.com/@enso-ui/data-import/-/data-import-5.6.8.tgz#139e0733f3966914328780b5e44495ceb192842e"
-  integrity sha512-LmaN7xJG5o5YhMzDzznVpCbnnkyjAriU+PhfRLLBWMg2cl1g+QYpUasLIGn+QYMg9hFLcO7erUUM3DRelmzofQ==
+  version "5.6.9"
+  resolved "https://registry.npmjs.org/@enso-ui/data-import/-/data-import-5.6.9.tgz#af79a4103710e51a47227321447a4ee6ceb02f25"
+  integrity sha512-mO6KtmIHiWRPoje0wetgcg35yKAK/INP98Eq6xpgEhXqERZhQqzmBO3xwHLopwDe4ciliMbyL14I6EBMlhO4Mg==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
 
 "@enso-ui/date@^2.1.0":
-  version "2.1.0"
-  resolved "https://registry.yarnpkg.com/@enso-ui/date/-/date-2.1.0.tgz#027578cfbb3cd1bd7d4c3ab9ac9b4dbc459af583"
-  integrity sha512-Cdm7z7G5+XTUDrFZZSYDhJAzQ/j1GLkQM7xNbYdu7h3NR75teDfplo+uS8R9Xwcqc32Y67gFvkLgkp9WJHdX/w==
+  version "2.1.1"
+  resolved "https://registry.npmjs.org/@enso-ui/date/-/date-2.1.1.tgz#b542bb496ace1cd23fca2f6a5385c5a071203b2a"
+  integrity sha512-uAB2OGlLaYqVlZGNCQEDwDn4zVsa5Tip9/oTPoFTsAH4msSl2MTI83My2Vd0cd2VIXvIclfZzhYdX30rCJBneg==
   dependencies:
-    date-fns "^2.0.0"
+    date-fns "^4.1.0"
 
 "@enso-ui/datepicker@^3.1.1":
   version "3.1.4"
@@ -169,11 +171,9 @@
     flatpickr "^4.5.0"
 
 "@enso-ui/directives@^3.1.1":
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/@enso-ui/directives/-/directives-3.1.2.tgz#4377e30116f10b367269ad47fab0afdf2da85d4d"
-  integrity sha512-l5uq1LBO2QE7IN7GobiYL7zvurK5A9BilOdFkKtmMWFW+jCgBcr9G2dLB3cnjBC1ma4cA7hjlEPk+RqJmPLkkw==
-  dependencies:
-    highlight.js "^11.0"
+  version "3.2.0"
+  resolved "https://registry.npmjs.org/@enso-ui/directives/-/directives-3.2.0.tgz#542b77c625aeb02e20d7cb4d044e3af75dc78938"
+  integrity sha512-xLDVJBx90yWCLEky/jY1eQfa5++Vla2jFAhV3nJfygnPBe/y5dwr9Q4BAt09oHIjPAkyL+/5jqsCZObu0+9WeA==
 
 "@enso-ui/divider@^3.1.1":
   version "3.1.1"
@@ -181,14 +181,14 @@
   integrity sha512-rYIrjdrQbTF781Xjymx3H9sn9h3+Bm/c6H4rhDZgoPk8mtZARm2xIPyfLe0BKjUPnssg2qOfDc96nMRsircZwg==
 
 "@enso-ui/documents@^4.2.3":
-  version "4.2.4"
-  resolved "https://registry.yarnpkg.com/@enso-ui/documents/-/documents-4.2.4.tgz#9a426831a0a60aff4aaf517773065064405f5de7"
-  integrity sha512-jQ/loHcwuRST7u1uBpBzfGZyp8umeJft4nNUq4eKw9/+RP2GiDllBDZx3uh10RLK6GXPhxIHBaHp7RBGtWb7tg==
+  version "4.2.7"
+  resolved "https://registry.npmjs.org/@enso-ui/documents/-/documents-4.2.7.tgz#b6790e0aebe41096e74b135d30845e4518015cfc"
+  integrity sha512-HYYkotBoqu4W3eHPnTQ+Z5RxaoIbSv8wKSqyLflKKaMWSw5vp0GhBR0rLbAbI4Zo/egJUE/S+l0HkZahqP5cUg==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    lodash "^4.17.10"
+    lodash-es "^4.18.1"
     v-tooltip "^4.0.0-beta.2"
 
 "@enso-ui/dropdown-indicator@^3.1.1":
@@ -201,9 +201,9 @@
     "@fortawesome/vue-fontawesome" "3.1.3"
 
 "@enso-ui/dropdown@^4.1.3":
-  version "4.1.3"
-  resolved "https://registry.yarnpkg.com/@enso-ui/dropdown/-/dropdown-4.1.3.tgz#6c19b757fd558d68ebdfe047ab9cdb3307f2b8a7"
-  integrity sha512-YBaMdj4DZsXPYBLbM57d/NmplAQaZ4r3XVGcAEyClvfS4iFQF+2w1EmMIRsl7jXcj1hK98H0rSTfOkYj4m4mVw==
+  version "4.1.7"
+  resolved "https://registry.npmjs.org/@enso-ui/dropdown/-/dropdown-4.1.7.tgz#7d089c5ec4b599d5ae1bb8d944780a74d73b76cb"
+  integrity sha512-VLTdz2qpeI0z6QBj6myzT5Gq3GeLrYlQY3RRbUMs1wKfbIOe/jQTHBhdeWpaA0vBKHB8NzgriMuplfERKyXvHA==
   dependencies:
     "@fortawesome/vue-fontawesome" "3.1.3"
 
@@ -213,42 +213,42 @@
   integrity sha512-53eG6hixHACl3pyZq9nK3z1l6XYDJq/3S7Fv1L+uvTNhMEP8ntkYMFAYvKYiifNJSp4nVx8dyCbF6sL3Ym8OXA==
 
 "@enso-ui/files@^5.4.5":
-  version "5.4.9"
-  resolved "https://registry.yarnpkg.com/@enso-ui/files/-/files-5.4.9.tgz#8e6a9635d757160e6f6be85394239b69577990bf"
-  integrity sha512-Xf7F7cFYJuDk4d2a3wdK1Z7Qofq9TAYT/jBdTVMnjYdhBbNjR+sn22V9iB6t5ggkMpIWy7AvpoczZz5mKtZM4g==
+  version "5.4.19"
+  resolved "https://registry.npmjs.org/@enso-ui/files/-/files-5.4.19.tgz#fb0ae2f45ef93b7e9ce57a4727d8bb39bf51b822"
+  integrity sha512-XxH3FC3KXoMILCHqEwEWlguqtHr4nm3CvrWUzc0rVn4LK/U5GaEtpzl1a4M8ivQtEUPKScjn/oZqROH38aXhCA==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-regular-svg-icons" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    lodash "^4.17.10"
+    lodash-es "^4.18.1"
 
 "@enso-ui/filters@^3.3.4":
-  version "3.3.6"
-  resolved "https://registry.yarnpkg.com/@enso-ui/filters/-/filters-3.3.6.tgz#3c233f356fb3bef92a28f8b9236ec435a980e008"
-  integrity sha512-lXNRZMDqM4lHNkr8Unn7Bg8sawcBM7pQvjz+/3tmhnCmTnTIMkkvMagFbjsOjo410EGIbHXpivVs0ATJ8JO6kw==
+  version "3.3.17"
+  resolved "https://registry.npmjs.org/@enso-ui/filters/-/filters-3.3.17.tgz#7e5be6f89d5594c819b9a05f7df0811f87db16c5"
+  integrity sha512-X+UfPzvqYPQVXadTT+xjiTuH43eM7UhYx1DFbvrrv3/6irtrbFzA/WMTYLVVoe0z9lvzyqNriy6u/WWsP5ZWbg==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    date-fns "^2.0.0"
+    date-fns "^4.1.0"
     v-tooltip "^4.0.0-beta.17"
 
 "@enso-ui/forms@^4.1.5":
-  version "4.1.12"
-  resolved "https://registry.yarnpkg.com/@enso-ui/forms/-/forms-4.1.12.tgz#bd6a1b2c6e58d1d3f9ad733d3d571affcf48ceff"
-  integrity sha512-1R88myFcG9EenRa9p8KVDTMMNxG6Sn3Nbxtq+plLS4osRioRhb3tKxlssND4no3eIheVv76xivwIiXKd5+S3eQ==
+  version "4.2.3"
+  resolved "https://registry.npmjs.org/@enso-ui/forms/-/forms-4.2.3.tgz#4e2c57122b05c48b3c25846b2c07a1a63cff3a60"
+  integrity sha512-XHMwvopFxHhcYEL31M38bobUr+Hk7AY7YI52Ll7CljyDRRwgZyTLXGX5rBAIud1CF3tyGsxUcTzc/lYNAhd8tw==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    lodash "^4.17.10"
+    lodash-es "^4.18.1"
     v-tooltip "^4.0.0-beta.2"
 
 "@enso-ui/google@^3.1.3":
-  version "3.1.4"
-  resolved "https://registry.yarnpkg.com/@enso-ui/google/-/google-3.1.4.tgz#e097459b9445723d30a93ab4823564bd243a2b6b"
-  integrity sha512-+ufpbhILnWkbs/tQSX2WTndxUpugk5Dxz4EZDN+X1L6H/M3paWIocRu+EEP3y8i0lMRn1qik5mzlRE4u0dqWxw==
+  version "3.1.5"
+  resolved "https://registry.npmjs.org/@enso-ui/google/-/google-3.1.5.tgz#af91b5ee8256a37071555840cd05067950ef34b2"
+  integrity sha512-NbY/tymnfAgqR2iq0tXZEoAZqnPUQ5wIa5xFd0Nlgkpmdt5scAn/mIq3It7eFZypMQr5HxENud3HoBiXID+dfA==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-brands-svg-icons" "^7.2.0"
@@ -256,26 +256,25 @@
     "@fortawesome/vue-fontawesome" "3.1.3"
 
 "@enso-ui/how-to@^5.2.4":
-  version "5.2.4"
-  resolved "https://registry.yarnpkg.com/@enso-ui/how-to/-/how-to-5.2.4.tgz#6eb6d7560e7146933737a04a65f68b26a9327960"
-  integrity sha512-BGc//WUBZd39N634oiyxcBfP6l9jZZDnhop0JVCFeeyRDGO3OxDETAlZJsWVtQaySv9pZvZxKGd70bzTxC/GuQ==
+  version "5.2.5"
+  resolved "https://registry.npmjs.org/@enso-ui/how-to/-/how-to-5.2.5.tgz#0c3269b76c1c506028ac4bcda8f261ec3bbb6a03"
+  integrity sha512-O10DMqjADUxHc+o1wo1r4d6P3fwoWjU5CKu/IzF37mxCORobrSIkZEw5qksGQ4y+XR1AspG6DfD8ul0e0zO+qQ==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-regular-svg-icons" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
     v-tooltip "^4.0.0-beta.2"
-    video.js "^7.0"
 
 "@enso-ui/io@^3.3.5":
-  version "3.3.8"
-  resolved "https://registry.yarnpkg.com/@enso-ui/io/-/io-3.3.8.tgz#ea9f838bc80147e43cb929b49ed4d8b4dfc88f74"
-  integrity sha512-27fcn/pfquzclBF1z1xE4amKFL0GGu0urJvT7t5HyZ4nwLtAVFim6c3CrFi0YIwIldHgGUhPSh7VTqNTkZGzYw==
+  version "3.3.10"
+  resolved "https://registry.npmjs.org/@enso-ui/io/-/io-3.3.10.tgz#ad506aef69bba377d1056accdcca1aebe3f44c49"
+  integrity sha512-Rwmy8ofcp9VKDg7Yk7AHoGQI+o8ktvYrAlGawWEg2Ytwul+9HhmpegxzrWZRIfpsyte9vrdDPlvqP/UUu42Acw==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    date-fns "^2.0.0"
+    date-fns "^4.1.0"
 
 "@enso-ui/laravel-validation@^3.1.0":
   version "3.1.0"
@@ -283,14 +282,14 @@
   integrity sha512-h8Say5xUzkQNiO4/0PM0GMVmopum1Z+oy4t8hQ9RnzRehefL8IzQPh2iycM1A5aaxvNGYmQoII95LUDYsOK4Dw==
 
 "@enso-ui/loader@^4.1.3":
-  version "4.2.1"
-  resolved "https://registry.yarnpkg.com/@enso-ui/loader/-/loader-4.2.1.tgz#b1a2c3173972957b42c7236a82e4034bd7274197"
-  integrity sha512-Q81Ypy6UiG0EYGk+shlcqRVaXaG1DpH8eI53BoWBPwj6I9P9FykMQQLPUuqJoAjf8uz6HHDe4AIxYwV224kwKg==
+  version "4.2.2"
+  resolved "https://registry.npmjs.org/@enso-ui/loader/-/loader-4.2.2.tgz#07ec66b02b599a292af4738a2b4199fc51269a1e"
+  integrity sha512-xl7pwCURZwfIstSAfy2ndyDy+rSDI8SYcLnZIsTs1XUqZxGAQMyjfIbueWfWkQmM3Nq7bw+fkNmbLxgKXpWJpg==
 
 "@enso-ui/localisation@^5.2.8":
-  version "5.2.19"
-  resolved "https://registry.yarnpkg.com/@enso-ui/localisation/-/localisation-5.2.19.tgz#3a9cda1337c5d879aa1aab7fba07995dda998a89"
-  integrity sha512-X6lYS88QDymJAMyUZhgAv2vxVsDSE+AgGs16ZobhmdIHw4hTUH/Qcuv2zSRQOyquqnwJtSo6P3sCANqfqfvGlQ==
+  version "5.2.24"
+  resolved "https://registry.npmjs.org/@enso-ui/localisation/-/localisation-5.2.24.tgz#ac5902e510a2e5faa265966287df199a3f2fb13e"
+  integrity sha512-27ieBbAiaC1VoYsuSukZGbMSLygxDmUNICctdTi3r/43X09BmHvQoKRO5wlug7W3A7O4UbH8xc5U7uTfwzKFPA==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
@@ -298,18 +297,18 @@
     flag-icons "^7.5.0"
 
 "@enso-ui/logs@^5.2.3":
-  version "5.2.3"
-  resolved "https://registry.yarnpkg.com/@enso-ui/logs/-/logs-5.2.3.tgz#1b3a414f7c113f8640a32224782d99aa18115c82"
-  integrity sha512-pbWC5M4ymxLm37MuOB/vCntN711nF+cyQ9dAOCOWdDAwyejuyAmN4+Rp7ETA3RIelupQDjtRQU21wAc0HCMbNA==
+  version "5.2.5"
+  resolved "https://registry.npmjs.org/@enso-ui/logs/-/logs-5.2.5.tgz#e04137faead1dea9235d0ce876c15a45d472dcf1"
+  integrity sha512-s4bdbUXJj0U+WXGn2CPeMGZj5466d30Pt4YI1iJGUzvwF3hgWQVmu0BnCC6g3I6b1VhYsmYVLOSBgv8MNsX8MA==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
 
 "@enso-ui/menus@^5.2.8":
-  version "5.2.26"
-  resolved "https://registry.yarnpkg.com/@enso-ui/menus/-/menus-5.2.26.tgz#e9be4c7de271a37cd2e64db4b4aebbe40c47b68b"
-  integrity sha512-dr632V3s4Tt5qZpnXdfcbmf9gdylJRB5MZ6c+wk6QCfoW8zNAKcjYiuQttBtgGc48wOwR9u+6k1Ed49PEpOReg==
+  version "5.2.28"
+  resolved "https://registry.npmjs.org/@enso-ui/menus/-/menus-5.2.28.tgz#95a6f4fa61d7590c1432e6c96c03eda2fe8d08de"
+  integrity sha512-EuaNLNfZulWj6B12ytB5y8/p/OWm3Pvdq7G+TFBi0oMsQPCelKAq5qGLKJMcu1r4JVuWZkMu/CDGR5Id3+/+JQ==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
@@ -317,12 +316,11 @@
     vuedraggable "^4.1.0"
 
 "@enso-ui/mixins@^5.1.1":
-  version "5.1.2"
-  resolved "https://registry.yarnpkg.com/@enso-ui/mixins/-/mixins-5.1.2.tgz#3cd5d580e9d14452d09f58cd101389181e91aad0"
-  integrity sha512-TUccKFO+2fS3AUwg+3x2eiNSART4ElRyPXc1oXdfSLGV6VcvRawlEBPyV+UUbQVK8oWyEu1wQeU2P3f2OQ9uVw==
+  version "5.1.3"
+  resolved "https://registry.npmjs.org/@enso-ui/mixins/-/mixins-5.1.3.tgz#75caf9cb28e97633e127dfc1f2bd728ea38d43d9"
+  integrity sha512-7BaZcas+7z0inmSyMwYyAFflWWJBoYUAziX9RO5qGVyfvOcD2Q/rpG8O7Eej8HGIKhiXplyeEm6Fzc39GKGM3g==
   dependencies:
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
-    "@sentry/browser" "^6.9.0"
 
 "@enso-ui/modal@^3.2.3":
   version "3.2.3"
@@ -330,27 +328,26 @@
   integrity sha512-RgWIITZGMP/bZYo5M3cXalWr1HYvy1driUJafwzf7emWVOyuXUPFtbCh/9sikPxCRegisHrOYvKgFUiHVC/D7g==
 
 "@enso-ui/money@^3.1.1":
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/@enso-ui/money/-/money-3.1.1.tgz#37eff1cc3fbada05641061f2be3f5781bfe762a3"
-  integrity sha512-mw0siw6nfkQNG2X3k9JAK1iWi4D2xKddzojb1Y0UGgB9e/ndLIdU2cDqMH2b5QgU1lNrJZLUu8lUxl5esvRxQw==
+  version "3.1.3"
+  resolved "https://registry.npmjs.org/@enso-ui/money/-/money-3.1.3.tgz#ecb0e32b0bdb7e2b4372d9f3d30a840ac4805081"
+  integrity sha512-W9hlWPzXbBj2A96C7iWMGxgVzakmYdRkbJ0K1WfQ4EZ/TCVwOIY7uoowjNGnWnK6WcAeMjbBkmucGE419u9J5A==
   dependencies:
     accounting-js "^1.1.1"
 
 "@enso-ui/notifications@^3.2.8":
-  version "3.2.8"
-  resolved "https://registry.yarnpkg.com/@enso-ui/notifications/-/notifications-3.2.8.tgz#2913d82ca0afe830e72c25c766129bf77193347f"
-  integrity sha512-akAB2WSqorAkVSZufvgTICqB9M4iZVtPk3AN2zS5tcVz0CVxsu3d8PnEx3UIm7PMDE4h31WdOC7TlTsUfl4jHQ==
+  version "3.3.0"
+  resolved "https://registry.npmjs.org/@enso-ui/notifications/-/notifications-3.3.0.tgz#da1c3c929e07d22ef30583f1433e8844594eade5"
+  integrity sha512-bP0994RRmQF11+YQIFfWDPLygldMRjOelJJ8fazUegBhCtpBwNPHhNFtoUm9lS9uZEdTP0Siu9wgKf7+KJPU/g==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    favico.js "^0.3.10"
-    lodash "^4.17.20"
+    lodash-es "^4.18.1"
 
 "@enso-ui/pagination@^1.0.0":
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/@enso-ui/pagination/-/pagination-1.0.1.tgz#519587c7f70ce0b3a80fea08660430c47cf483c9"
-  integrity sha512-VwMU47ZpwvF4qk1ckQBTf7CY5RMSBMwQ8Z2wzm3a8x3RfyqMMz4ThrXVFt0XuBzxcX7+eOhrGObsL3Cdrlacpw==
+  version "1.0.2"
+  resolved "https://registry.npmjs.org/@enso-ui/pagination/-/pagination-1.0.2.tgz#ee60e564fd2b0141a208d0c909418cb3298a5846"
+  integrity sha512-gFeYHEKZ4FgOWmzUERhObC4I5QvkD7Jz3kvhZ8yn7/w+X2Uy1MbcFKS4yrklaQs8nf4n1q9xTYB5HWiZKku6iQ==
 
 "@enso-ui/people@^5.2.3":
   version "5.2.4"
@@ -406,19 +403,19 @@
     "@fortawesome/vue-fontawesome" "3.1.3"
 
 "@enso-ui/search-mode@^3.1.1":
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/@enso-ui/search-mode/-/search-mode-3.1.1.tgz#b9358078d824e295177ba1cd19f4d182fb20e456"
-  integrity sha512-p7v6vaqnfVWrGVwF71POYV7L3i9ADkOxd38ZoseI4zcm3It8jBYJ8FlTOOJJtNOA0gU9sKjvya6cqZeDb3yWvw==
+  version "3.1.2"
+  resolved "https://registry.npmjs.org/@enso-ui/search-mode/-/search-mode-3.1.2.tgz#12d355caf554bb1239776d705b51f7e56ff22c86"
+  integrity sha512-Ako+P32bezcZO3P5n3jhkyRTNs9I9ZQ+UkXuCqrjOsQMU9epdQv2X2SjFqmE/zA3EsnObC0bZt2m0yWQFzV1ng==
 
 "@enso-ui/select@^4.1.4":
-  version "4.1.8"
-  resolved "https://registry.yarnpkg.com/@enso-ui/select/-/select-4.1.8.tgz#11500e6e16720637b683e399adcaaf40256756b2"
-  integrity sha512-RllHXgF39+bOPEiEtEf/cowVdTOYlkUqE9smWixneXw4yR3RMETdNks+mrL+K9z7dklbBthEzC0PNHxcuYl41A==
+  version "4.1.19"
+  resolved "https://registry.npmjs.org/@enso-ui/select/-/select-4.1.19.tgz#de297fedcdaa99eea9286f0fad592e9e267d20c7"
+  integrity sha512-L88svc5FTYpKIMcoS7KnNQMkZBNM86r6PATCUduGU2VRnf6vK0QfpyUa1i0YISXWjzQNPYcnqr7tRn86ibqXUA==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    lodash "^4.17.10"
+    lodash-es "^4.18.1"
 
 "@enso-ui/sentry@^1.1.0":
   version "1.1.0"
@@ -431,43 +428,43 @@
   integrity sha512-lURgkjJulNGs5TZaD4AtaqFZRyv2zv9YEGSfjJOM6FLE/qpa+5rFyCd2wmbkKTcAs5ddUsBGSdUwbGXgdjHWOw==
 
 "@enso-ui/switch@^2.1.1":
-  version "2.1.2"
-  resolved "https://registry.yarnpkg.com/@enso-ui/switch/-/switch-2.1.2.tgz#e249ab1e7f1ff9a7729fdcafff9e500a6f5ebab7"
-  integrity sha512-rw46eTRZZLExIJG8jdRK64VtYkw1sy9G9ga+pFOGqReFXNmyNRMJc3VR3FmlsaMHWDO2uf2L/fZzhTFc0YNgtw==
+  version "2.1.4"
+  resolved "https://registry.npmjs.org/@enso-ui/switch/-/switch-2.1.4.tgz#d89b54b83db52689c15e0d79b6f3297c8252f421"
+  integrity sha512-n7lKg5wEHEpnzL98VM/OifASnF1tnb6WNiE8N8bEpshtGKoB4U+sOfoqHk5MCTvG729YEy7XvZiLuYHitqkkFw==
 
 "@enso-ui/tables@^4.1.4":
-  version "4.1.17"
-  resolved "https://registry.yarnpkg.com/@enso-ui/tables/-/tables-4.1.17.tgz#4a6b9b09014e014d63548016786e3876532389cf"
-  integrity sha512-jXpwarawd2qRDir0qSATvgqoFBbeuBUZQkQZXBGvJ+ERd+qvW3EzAWswrzG+L3ykXE63Rc0M5iD5uJ7v5nDNZw==
+  version "4.1.32"
+  resolved "https://registry.npmjs.org/@enso-ui/tables/-/tables-4.1.32.tgz#d77accd682946544c77da28426403d514752adc4"
+  integrity sha512-FDQnaApijnz9n/Be4l4oxIbdrcXjErhN/ra1OCtI615sFiJjViKyOW/eMo06jcMhNLgpqZVv6d1NOJVz/lCosQ==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    lodash "^4.17.11"
+    lodash-es "^4.18.1"
     v-tooltip "^4.0.0-beta.2"
 
 "@enso-ui/tabs@^3.1.1":
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/@enso-ui/tabs/-/tabs-3.1.1.tgz#28925b0b3ab9d6a34c294de4e987e9151c7da3ba"
-  integrity sha512-p4C1SyrfxVLrMYA/C7V5rhebk3YEIj5tNun9O2ZZ+6FQYvc65SUxKMDjz0p5lrcYnJ9vH6s2Z4T9AgG3uwC4hQ==
+  version "3.1.4"
+  resolved "https://registry.npmjs.org/@enso-ui/tabs/-/tabs-3.1.4.tgz#8da21e587c5a6112ab5806abdfa2641d10ba9cb3"
+  integrity sha512-n5lw4wCoqB/ajafxQ23hHMtbHdcpGB2kIW7Vun6FlqusDhGZO7d7HAawJlBY5iGD+veg+2KwEykSv3+FELe2Hw==
   dependencies:
     animate.css "^4.0.0"
 
 "@enso-ui/tasks@^5.1.4":
-  version "5.1.9"
-  resolved "https://registry.yarnpkg.com/@enso-ui/tasks/-/tasks-5.1.9.tgz#c029cb26bb1faedbc57c56f3f095ece9334f3c26"
-  integrity sha512-TRQhf6D0pMTGpwS35RYWI06sLs+tMvpHKquN7p4tcLvxsTfhKQqB6hLqSk5qpSYkAyRaCG7ZdyVkpk4HkD559g==
+  version "5.1.13"
+  resolved "https://registry.npmjs.org/@enso-ui/tasks/-/tasks-5.1.13.tgz#63fc65203348797cfb97923bedba32c8281613c7"
+  integrity sha512-AzZo49/LdlO5xNax7xzpEiONN62vNlSfxuIxtWaxobn9lYDv4p8JvZ222vc16enuDH1HXGaO7iUR5zer+6w0dg==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    lodash "^4.17.20"
+    lodash-es "^4.18.1"
     v-tooltip "^4.0.0-beta.2"
 
 "@enso-ui/themes@^3.3.14":
-  version "3.3.25"
-  resolved "https://registry.yarnpkg.com/@enso-ui/themes/-/themes-3.3.25.tgz#5c1184e1a4f48eaa1ca3b4a60d99a396cbc278fd"
-  integrity sha512-GWV6MSdaqeKRVxUUr4UVkLCzjB/ATpuKQ4Qg0N3u8hqnPVnsubWL4FZaxnrFZzLVU3t11KCubicPwKkawHkl/Q==
+  version "3.3.47"
+  resolved "https://registry.npmjs.org/@enso-ui/themes/-/themes-3.3.47.tgz#70fd3cd9941c28fd9f4f1107faf6bdc67245dbb0"
+  integrity sha512-uo81YzW9TJ2S0VCdv0yPBqQdNm/+tXZJULjiS0wTJ/Ls5LO4sHA00VRPUnvJ2nVC9Wh6WEZJMeWkhkUQQtQOTw==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
@@ -486,16 +483,14 @@
     nanoid "^3.1.30"
 
 "@enso-ui/transitions@^2.1.1":
-  version "2.2.1"
-  resolved "https://registry.yarnpkg.com/@enso-ui/transitions/-/transitions-2.2.1.tgz#87ef7e8202622cfcf9e1394c3058054318264dd3"
-  integrity sha512-SfsoftDVOsxPzk3+b36hRX8zcXLr6bY0ZraYCZLp1zpYK4R/OtHdDBAsioRZLQFCXCf0nJ1w4a+AOZ+ZJUpBVg==
-  dependencies:
-    animate.css "^4.0.0"
+  version "2.2.2"
+  resolved "https://registry.npmjs.org/@enso-ui/transitions/-/transitions-2.2.2.tgz#b030da2eabc3bc88a8aa8a5f075f143f7dd4ccdd"
+  integrity sha512-O/vAe/WZnwttkX4naOl2SqJJRS7KXbMDBrHoM38ashC82ve/6YH48py9NacZtgmqCXObM9w7YS+uDUOspoRmyw==
 
 "@enso-ui/tutorials@^5.2.3":
-  version "5.2.8"
-  resolved "https://registry.yarnpkg.com/@enso-ui/tutorials/-/tutorials-5.2.8.tgz#63f2d6af62e17137bedeaff4b959a35ed3125a39"
-  integrity sha512-pCAzyTqPTweQ7IIi0PgbBfMYb8i4weZP99mEjyRy2+W+y1alfgAfIMEQcqueGOunS69wpKUgHsXo0A1ynN9Thw==
+  version "5.2.9"
+  resolved "https://registry.npmjs.org/@enso-ui/tutorials/-/tutorials-5.2.9.tgz#3c605e3a34e62e2451d7d5fe8d345d3a691fcee1"
+  integrity sha512-dOwUMZthfA/8K+3c9NYuHVDspQe19sNNc69pIdcv9BHmwYteyHQEfZZe9V5AAX+Q6VVZPyCHf49OHLXKjpeZyw==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
@@ -503,26 +498,26 @@
     driver.js "^0.9.8"
 
 "@enso-ui/typeahead@^4.1.3":
-  version "4.1.3"
-  resolved "https://registry.yarnpkg.com/@enso-ui/typeahead/-/typeahead-4.1.3.tgz#7a90dcbf4675942bb711135fb70c71ecd796867d"
-  integrity sha512-cRiJaxX36U7e+l8H5W3x4Bun5QsSka6ha/FW4eylGKU5BIAeQGHCs4Y2o8j0kcr0Sk0KtyNabwn/PkqAQoy2Lw==
+  version "4.1.9"
+  resolved "https://registry.npmjs.org/@enso-ui/typeahead/-/typeahead-4.1.9.tgz#11730a543f213d5f65ff0c3ae80f0429753f8881"
+  integrity sha512-hBk1nlO/jhkdExIU1twaKHtk+ZgMhk7sEXG9z4Qyw2mowqCD0p6j4ONVzqhWrNQThEGeraJDNvHoJ6uvP8vJng==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
     "@fortawesome/vue-fontawesome" "3.1.3"
-    lodash "^4.17.10"
+    lodash-es "^4.18.1"
 
-"@enso-ui/ui@^7.1.34":
-  version "7.1.34"
-  resolved "https://registry.yarnpkg.com/@enso-ui/ui/-/ui-7.1.34.tgz#7caeced67087bc91cbaf4be8a89835150686116d"
-  integrity sha512-C76wni9tqP3/Egf/N8raby+XU0qatiB0/kvwRwbI4mmPUmK4fBX0hZn1fAiQAmPtvwF8CG44PW2HcU2qST7Ryw==
+"@enso-ui/ui@^7.2.0":
+  version "7.2.0"
+  resolved "https://registry.npmjs.org/@enso-ui/ui/-/ui-7.2.0.tgz#fbe827d1d5c417f828e9d2328875fac17de82471"
+  integrity sha512-MHe2sQBRKEmspGP2bi64i/wmu/+907hFDKRewuCW10ed9NnRSGhB3pmE6rTfeSCwWCYPcq5YrM9BAsuWUtTLHg==
   dependencies:
-    tiny-emitter "^2.1.0"
+    animate.css "^4.1.1"
 
 "@enso-ui/uploader@^3.1.1":
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/@enso-ui/uploader/-/uploader-3.1.1.tgz#29cc62eb1fbf852b2cede8a29f8587b0bddb75a0"
-  integrity sha512-DdWJqlnQ5NtpiPxCVh9nuN9xzVCbLZg7zTupXPW7BMKroCi1itOrZ3yqGs5u16xHyP1xonH+udNgCLKbk3GlRQ==
+  version "3.1.2"
+  resolved "https://registry.npmjs.org/@enso-ui/uploader/-/uploader-3.1.2.tgz#9720123448e97c0ac9bc2f5b43993396112346a9"
+  integrity sha512-VQjWZIHz6HeSqngfsOtrbtn3SAwPZxQr/oKHEVB5SRyfTN5wpItmgUUPfKsSTMzTKAew7c4ORGO3PfrGMxkOog==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-solid-svg-icons" "^7.2.0"
@@ -538,9 +533,9 @@
     "@fortawesome/vue-fontawesome" "3.1.3"
 
 "@enso-ui/users@^3.1.5":
-  version "3.1.10"
-  resolved "https://registry.yarnpkg.com/@enso-ui/users/-/users-3.1.10.tgz#7046835a112b9f592a3d6cf8222d36a21a8121c4"
-  integrity sha512-Mmw7fFf9Awl1brMB/DCDtGrukenob5xUbaF0RPVCAY8Wo5A7CD78sAqtfQAApoZNEqSkomyIGtN6nI3Svtv4wQ==
+  version "3.1.14"
+  resolved "https://registry.npmjs.org/@enso-ui/users/-/users-3.1.14.tgz#f5db497fbf7600921e3e9f662c428ba6fe271fe6"
+  integrity sha512-UfFgaEc14F06HGhP/jY/aJZnCQGEESUQGFtrVCiFM2WxcmjsyIw4Iny+IzsXU1OcUKpNPclL/QvtocEhMRSGKg==
   dependencies:
     "@fortawesome/fontawesome-svg-core" "^7.2.0"
     "@fortawesome/free-brands-svg-icons" "^7.2.0"
@@ -548,11 +543,12 @@
     "@fortawesome/vue-fontawesome" "3.1.3"
 
 "@enso-ui/wysiwyg@^3.1.1":
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/@enso-ui/wysiwyg/-/wysiwyg-3.1.1.tgz#70c1f6a7d212e45cd42fc168de51e4ecfb37922f"
-  integrity sha512-LyZTKmuJTYkQLNuctG2Qj0GVlxTN2FUQbKQBkOsO9uR+F9MnEJ0Pzqx0FSFr8UJDpub/r4WhDdOBMTKgoBtESQ==
+  version "3.2.2"
+  resolved "https://registry.npmjs.org/@enso-ui/wysiwyg/-/wysiwyg-3.2.2.tgz#f8b3be9eeb0ac81cd691b6e7f8f3396e0dd2a2d7"
+  integrity sha512-dEbgjoxVG9MazesftUWYsQM3m5WYfUb5ufnHPz7flBQhHk8clC/Sz0vuhdWRTuTveTN9r/05Hvj5WVHawHg5xw==
   dependencies:
     "@tinymce/tinymce-vue" "^4.0.0"
+    trix "^2.1.19"
 
 "@esbuild/aix-ppc64@0.27.7":
   version "0.27.7"
@@ -895,7 +891,7 @@
 
 "@popperjs/core@^2.11.0":
   version "2.11.8"
-  resolved "https://registry.yarnpkg.com/@popperjs/core/-/core-2.11.8.tgz#6b79032e760a0899cd4204710beede972a3a185f"
+  resolved "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz#6b79032e760a0899cd4204710beede972a3a185f"
   integrity sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==
 
 "@rolldown/pluginutils@1.0.0-rc.13":
@@ -1033,84 +1029,73 @@
   resolved "https://registry.yarnpkg.com/@rtsao/scc/-/scc-1.1.0.tgz#927dd2fae9bc3361403ac2c7a00c32ddce9ad7e8"
   integrity sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==
 
-"@sentry/browser@6.19.7", "@sentry/browser@^6.9.0":
-  version "6.19.7"
-  resolved "https://registry.yarnpkg.com/@sentry/browser/-/browser-6.19.7.tgz#a40b6b72d911b5f1ed70ed3b4e7d4d4e625c0b5f"
-  integrity sha512-oDbklp4O3MtAM4mtuwyZLrgO1qDVYIujzNJQzXmi9YzymJCuzMLSRDvhY83NNDCRxf0pds4DShgYeZdbSyKraA==
+"@sentry/browser-utils@10.78.0":
+  version "10.78.0"
+  resolved "https://registry.npmjs.org/@sentry/browser-utils/-/browser-utils-10.78.0.tgz#158264357958752039e8a85a50489a6f772b27f6"
+  integrity sha512-zlIrDub15KsHb0CacqDSnXevV0Z67IvfhB/5zb6I/DavIfMHJC4urvIXMkLzSktfAbLB3m7cQpMoqQBhhoB1kQ==
   dependencies:
-    "@sentry/core" "6.19.7"
-    "@sentry/types" "6.19.7"
-    "@sentry/utils" "6.19.7"
-    tslib "^1.9.3"
+    "@sentry/conventions" "^0.16.0"
+    "@sentry/core" "10.78.0"
 
-"@sentry/core@6.19.7":
-  version "6.19.7"
-  resolved "https://registry.yarnpkg.com/@sentry/core/-/core-6.19.7.tgz#156aaa56dd7fad8c89c145be6ad7a4f7209f9785"
-  integrity sha512-tOfZ/umqB2AcHPGbIrsFLcvApdTm9ggpi/kQZFkej7kMphjT+SGBiQfYtjyg9jcRW+ilAR4JXC9BGKsdEQ+8Vw==
+"@sentry/browser@10.78.0", "@sentry/browser@^10.78.0":
+  version "10.78.0"
+  resolved "https://registry.npmjs.org/@sentry/browser/-/browser-10.78.0.tgz#3c40d28d41e2fc7665ec75928b01028ff5016e65"
+  integrity sha512-azZBJHq5XxOhQAKdMpkBR7ERR0fSaTS+aQzfayicFk/xMepmFjWgAm2Vph1od2ULyY0OCadIfipCpu/cbsIJMA==
   dependencies:
-    "@sentry/hub" "6.19.7"
-    "@sentry/minimal" "6.19.7"
-    "@sentry/types" "6.19.7"
-    "@sentry/utils" "6.19.7"
-    tslib "^1.9.3"
+    "@sentry/browser-utils" "10.78.0"
+    "@sentry/conventions" "^0.16.0"
+    "@sentry/core" "10.78.0"
+    "@sentry/feedback" "10.78.0"
+    "@sentry/replay" "10.78.0"
+    "@sentry/replay-canvas" "10.78.0"
 
-"@sentry/hub@6.19.7":
-  version "6.19.7"
-  resolved "https://registry.yarnpkg.com/@sentry/hub/-/hub-6.19.7.tgz#58ad7776bbd31e9596a8ec46365b45cd8b9cfd11"
-  integrity sha512-y3OtbYFAqKHCWezF0EGGr5lcyI2KbaXW2Ik7Xp8Mu9TxbSTuwTe4rTntwg8ngPjUQU3SUHzgjqVB8qjiGqFXCA==
+"@sentry/conventions@^0.16.0":
+  version "0.16.0"
+  resolved "https://registry.npmjs.org/@sentry/conventions/-/conventions-0.16.0.tgz#3b58d15714cf44dca1518496c00749eec5525009"
+  integrity sha512-fO9PLmHdVURcSPUpWCItWAtgKiMwGdJHbovoSEyLplX5sxs2ugvI4CBPTrkkgqhObnZOD0CnWBKDzSVQYBKEyQ==
+
+"@sentry/core@10.78.0":
+  version "10.78.0"
+  resolved "https://registry.npmjs.org/@sentry/core/-/core-10.78.0.tgz#4a05cde2e455650bb8c68100d2040e2b5f246194"
+  integrity sha512-MMR4ME+agrjbvQ0DtTYJJypm+QlCoz9UJgWN8gjcXqlyDjYk69LwPjnaocYN1JyQMy2dx5Hk4S/Rt12gTQ5cGw==
   dependencies:
-    "@sentry/types" "6.19.7"
-    "@sentry/utils" "6.19.7"
-    tslib "^1.9.3"
+    "@sentry/conventions" "^0.16.0"
 
-"@sentry/minimal@6.19.7":
-  version "6.19.7"
-  resolved "https://registry.yarnpkg.com/@sentry/minimal/-/minimal-6.19.7.tgz#b3ee46d6abef9ef3dd4837ebcb6bdfd01b9aa7b4"
-  integrity sha512-wcYmSJOdvk6VAPx8IcmZgN08XTXRwRtB1aOLZm+MVHjIZIhHoBGZJYTVQS/BWjldsamj2cX3YGbGXNunaCfYJQ==
+"@sentry/feedback@10.78.0":
+  version "10.78.0"
+  resolved "https://registry.npmjs.org/@sentry/feedback/-/feedback-10.78.0.tgz#6061daef45e4eeb395a2681956bf6a24400dc462"
+  integrity sha512-sFcZ/TowGAIlbijurWmtO35RtwYwtwv74yKO3x0yxlre5gsmocdbJxi/zYyuuwypCClTFb1cSBtOrRVb7e7yjA==
   dependencies:
-    "@sentry/hub" "6.19.7"
-    "@sentry/types" "6.19.7"
-    tslib "^1.9.3"
+    "@sentry/core" "10.78.0"
 
-"@sentry/tracing@6.19.7":
-  version "6.19.7"
-  resolved "https://registry.yarnpkg.com/@sentry/tracing/-/tracing-6.19.7.tgz#54bb99ed5705931cd33caf71da347af769f02a4c"
-  integrity sha512-ol4TupNnv9Zd+bZei7B6Ygnr9N3Gp1PUrNI761QSlHtPC25xXC5ssSD3GMhBgyQrcvpuRcCFHVNNM97tN5cZiA==
+"@sentry/replay-canvas@10.78.0":
+  version "10.78.0"
+  resolved "https://registry.npmjs.org/@sentry/replay-canvas/-/replay-canvas-10.78.0.tgz#1fda7522309d175f574e69eb082ba67b36711703"
+  integrity sha512-opwqU4kZFKxIaOcpHy237bvNzcc4wSGYOv76al7iwktHlnw7h1ggf048bHF9pIPOGxMEA9N/X+vHar6z8nCAtw==
   dependencies:
-    "@sentry/hub" "6.19.7"
-    "@sentry/minimal" "6.19.7"
-    "@sentry/types" "6.19.7"
-    "@sentry/utils" "6.19.7"
-    tslib "^1.9.3"
+    "@sentry/core" "10.78.0"
+    "@sentry/replay" "10.78.0"
 
-"@sentry/types@6.19.7":
-  version "6.19.7"
-  resolved "https://registry.yarnpkg.com/@sentry/types/-/types-6.19.7.tgz#c6b337912e588083fc2896eb012526cf7cfec7c7"
-  integrity sha512-jH84pDYE+hHIbVnab3Hr+ZXr1v8QABfhx39KknxqKWr2l0oEItzepV0URvbEhB446lk/S/59230dlUUIBGsXbg==
-
-"@sentry/utils@6.19.7":
-  version "6.19.7"
-  resolved "https://registry.yarnpkg.com/@sentry/utils/-/utils-6.19.7.tgz#6edd739f8185fd71afe49cbe351c1bbf5e7b7c79"
-  integrity sha512-z95ECmE3i9pbWoXQrD/7PgkBAzJYR+iXtPuTkpBjDKs86O3mT+PXOT3BAn79w2wkn7/i3vOGD2xVr1uiMl26dA==
+"@sentry/replay@10.78.0":
+  version "10.78.0"
+  resolved "https://registry.npmjs.org/@sentry/replay/-/replay-10.78.0.tgz#aa55118135c198a43b2ad17e1632dbc865d10c20"
+  integrity sha512-W2TEKRmoZFvEK01u9+F6GKxQsH8xYFOF+A/+OaDoYqpBAj2zJ1oosLFvwbOS74eg3rDkmkEyWCm+p7M8JNk2oA==
   dependencies:
-    "@sentry/types" "6.19.7"
-    tslib "^1.9.3"
+    "@sentry/browser-utils" "10.78.0"
+    "@sentry/core" "10.78.0"
 
-"@sentry/vue@6.19.7":
-  version "6.19.7"
-  resolved "https://registry.yarnpkg.com/@sentry/vue/-/vue-6.19.7.tgz#3f3a880caef777a79fd1e2245768979642cf6885"
-  integrity sha512-TW2yrbNebpWDN9CcQQuDNWZ3BCM/noDS1jz91W0bcsaAeoZwG0xgcHZqFwL+ms0G/yQmRc2Joe0fKPYp03IBGg==
+"@sentry/vue@^10.78.0":
+  version "10.78.0"
+  resolved "https://registry.npmjs.org/@sentry/vue/-/vue-10.78.0.tgz#e24184e958942fdb425104bb16b7e591447e6764"
+  integrity sha512-EFF+9JlrcTFbSyI0XbKsaqk3bnGt1PiNGin3PLjTO6GOy0ztafki1n5+Z7Ryx/dCl4xogNz62uKN6aC7LObX9w==
   dependencies:
-    "@sentry/browser" "6.19.7"
-    "@sentry/core" "6.19.7"
-    "@sentry/minimal" "6.19.7"
-    "@sentry/types" "6.19.7"
-    "@sentry/utils" "6.19.7"
-    tslib "^1.9.3"
+    "@sentry/browser" "10.78.0"
+    "@sentry/conventions" "^0.16.0"
+    "@sentry/core" "10.78.0"
 
 "@tinymce/tinymce-vue@^4.0.0":
   version "4.0.7"
-  resolved "https://registry.yarnpkg.com/@tinymce/tinymce-vue/-/tinymce-vue-4.0.7.tgz#811dd87a2a9f70e60c43c2d9d932771c0c8b4677"
+  resolved "https://registry.npmjs.org/@tinymce/tinymce-vue/-/tinymce-vue-4.0.7.tgz#811dd87a2a9f70e60c43c2d9d932771c0c8b4677"
   integrity sha512-1esB8wGWrjPCY+rK8vy3QB1cxwXo7HLJWuNrcyPl6LOVR+QJjub0OiV/C+TUEsLN6OpCtRv+QnIqMC5vXz783Q==
   dependencies:
     tinymce "^5.5.0"
@@ -1130,42 +1115,15 @@
   resolved "https://registry.yarnpkg.com/@types/json5/-/json5-0.0.29.tgz#ee28707ae94e11d2b827bcbe5270bcea7f3e71ee"
   integrity sha512-dRLjCWHYg4oaA77cxO64oO+7JwCwnIzkZPdrrC71jQmQtlhM556pwKo5bUzqvZndkVbeFLIIi+9TC40JNF5hNQ==
 
+"@types/trusted-types@^2.0.7":
+  version "2.0.7"
+  resolved "https://registry.npmjs.org/@types/trusted-types/-/trusted-types-2.0.7.tgz#baccb07a970b91707df3a3e8ba6896c57ead2d11"
+  integrity sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==
+
 "@ungap/structured-clone@^1.2.0":
   version "1.3.0"
   resolved "https://registry.yarnpkg.com/@ungap/structured-clone/-/structured-clone-1.3.0.tgz#d06bbb384ebcf6c505fde1c3d0ed4ddffe0aaff8"
   integrity sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==
-
-"@videojs/http-streaming@2.16.3":
-  version "2.16.3"
-  resolved "https://registry.yarnpkg.com/@videojs/http-streaming/-/http-streaming-2.16.3.tgz#d9b460c3716436327dbab4b1faeb2a767f05dcef"
-  integrity sha512-91CJv5PnFBzNBvyEjt+9cPzTK/xoVixARj2g7ZAvItA+5bx8VKdk5RxCz/PP2kdzz9W+NiDUMPkdmTsosmy69Q==
-  dependencies:
-    "@babel/runtime" "^7.12.5"
-    "@videojs/vhs-utils" "3.0.5"
-    aes-decrypter "3.1.3"
-    global "^4.4.0"
-    m3u8-parser "4.8.0"
-    mpd-parser "^0.22.1"
-    mux.js "6.0.1"
-    video.js "^6 || ^7"
-
-"@videojs/vhs-utils@3.0.5", "@videojs/vhs-utils@^3.0.4", "@videojs/vhs-utils@^3.0.5":
-  version "3.0.5"
-  resolved "https://registry.yarnpkg.com/@videojs/vhs-utils/-/vhs-utils-3.0.5.tgz#665ba70d78258ba1ab977364e2fe9f4d4799c46c"
-  integrity sha512-PKVgdo8/GReqdx512F+ombhS+Bzogiofy1LgAj4tN8PfdBx3HSS7V5WfJotKTqtOWGwVfSWsrYN/t09/DSryrw==
-  dependencies:
-    "@babel/runtime" "^7.12.5"
-    global "^4.4.0"
-    url-toolkit "^2.2.1"
-
-"@videojs/xhr@2.6.0":
-  version "2.6.0"
-  resolved "https://registry.yarnpkg.com/@videojs/xhr/-/xhr-2.6.0.tgz#cd897e0ad54faf497961bcce3fa16dc15a26bb80"
-  integrity sha512-7J361GiN1tXpm+gd0xz2QWr3xNWBE+rytvo8J3KuggFaLg+U37gZQ2BuPLcnkfGffy2e+ozY70RHC8jt7zjA6Q==
-  dependencies:
-    "@babel/runtime" "^7.5.5"
-    global "~4.4.0"
-    is-function "^1.0.1"
 
 "@vitejs/plugin-vue@^6.0.5":
   version "6.0.6"
@@ -1300,11 +1258,6 @@
   resolved "https://registry.yarnpkg.com/@vue/shared/-/shared-3.5.33.tgz#b41070039e91d2921edb4c38cbcc80f498a24f3a"
   integrity sha512-5vR2QIlmaLG77Ygd4pMP6+SGQ5yox9VhtnbDWTy9DzMzdmeLxZ1QqxrywEZ9sa1AVubfIJyaCG3ytyWU81ufcQ==
 
-"@xmldom/xmldom@^0.8.3":
-  version "0.8.13"
-  resolved "https://registry.yarnpkg.com/@xmldom/xmldom/-/xmldom-0.8.13.tgz#00d1dd940b218dff2e49309d410d8bb212159225"
-  integrity sha512-KRYzxepc14G/CEpEGc3Yn+JKaAeT63smlDr+vjB8jRfgTBBI9wRj/nkQEO+ucV8p8I9bfKLWp37uHgFrbntPvw==
-
 "@yarnpkg/lockfile@^1.1.0":
   version "1.1.0"
   resolved "https://registry.yarnpkg.com/@yarnpkg/lockfile/-/lockfile-1.1.0.tgz#e77a97fbd345b76d83245edcd17d393b1b41fb31"
@@ -1312,7 +1265,7 @@
 
 accounting-js@^1.1.1:
   version "1.1.1"
-  resolved "https://registry.yarnpkg.com/accounting-js/-/accounting-js-1.1.1.tgz#7fe4b3f70c01ebe0b85c02c5f107f1393b880c9e"
+  resolved "https://registry.npmjs.org/accounting-js/-/accounting-js-1.1.1.tgz#7fe4b3f70c01ebe0b85c02c5f107f1393b880c9e"
   integrity sha512-y7mSSvP1ZsOgeUPnGxhQaTIEpVYzLB8N+yqFjDICe/xiNq/kIgGZ6tfqwi2qPFqf0e2BnSsqiKt4IuzhRjpG8A==
   dependencies:
     is-string "^1.0.4"
@@ -1328,16 +1281,6 @@ acorn@^8.16.0, acorn@^8.9.0:
   resolved "https://registry.yarnpkg.com/acorn/-/acorn-8.16.0.tgz#4ce79c89be40afe7afe8f3adb902a1f1ce9ac08a"
   integrity sha512-UVJyE9MttOsBQIDKw1skb9nAwQuR5wuGD3+82K6JgJlm/Y+KI92oNsMNGZCYdDsVtRHSak0pcV5Dno5+4jh9sw==
 
-aes-decrypter@3.1.3:
-  version "3.1.3"
-  resolved "https://registry.yarnpkg.com/aes-decrypter/-/aes-decrypter-3.1.3.tgz#65ff5f2175324d80c41083b0e135d1464b12ac35"
-  integrity sha512-VkG9g4BbhMBy+N5/XodDeV6F02chEk9IpgRTq/0bS80y4dzy79VH2Gtms02VXomf3HmyRe3yyJYkJ990ns+d6A==
-  dependencies:
-    "@babel/runtime" "^7.12.5"
-    "@videojs/vhs-utils" "^3.0.5"
-    global "^4.4.0"
-    pkcs7 "^1.0.4"
-
 ajv@^6.12.4:
   version "6.14.0"
   resolved "https://registry.yarnpkg.com/ajv/-/ajv-6.14.0.tgz#fd067713e228210636ebb08c60bd3765d6dbe73a"
@@ -1350,7 +1293,7 @@ ajv@^6.12.4:
 
 animate.css@^4.0.0, animate.css@^4.1.1:
   version "4.1.1"
-  resolved "https://registry.yarnpkg.com/animate.css/-/animate.css-4.1.1.tgz#614ec5a81131d7e4dc362a58143f7406abd68075"
+  resolved "https://registry.npmjs.org/animate.css/-/animate.css-4.1.1.tgz#614ec5a81131d7e4dc362a58143f7406abd68075"
   integrity sha512-+mRmCTv6SbCmtYJCN4faJMNFVNN5EuCTTprDTAo7YzIGji2KADmakjVA3+8mVDkZ2Bf09vayB35lSQIex2+QaQ==
 
 ansi-regex@^5.0.1:
@@ -1584,7 +1527,7 @@ bulma@^1.0.4:
 
 call-bind-apply-helpers@^1.0.1, call-bind-apply-helpers@^1.0.2:
   version "1.0.2"
-  resolved "https://registry.yarnpkg.com/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz#4b5428c222be985d79c3d82657479dbe0b59b2d6"
+  resolved "https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz#4b5428c222be985d79c3d82657479dbe0b59b2d6"
   integrity sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ==
   dependencies:
     es-errors "^1.3.0"
@@ -1628,17 +1571,17 @@ chalk@^4.0.0, chalk@^4.1.2:
 
 chart.js@^3.0.0:
   version "3.9.1"
-  resolved "https://registry.yarnpkg.com/chart.js/-/chart.js-3.9.1.tgz#3abf2c775169c4c71217a107163ac708515924b8"
+  resolved "https://registry.npmjs.org/chart.js/-/chart.js-3.9.1.tgz#3abf2c775169c4c71217a107163ac708515924b8"
   integrity sha512-Ro2JbLmvg83gXF5F4sniaQ+lTbSv18E+TIf2cOeiH1Iqd2PGFOtem+DUufMZsCJwFE7ywPOpfXFBwRTGq7dh6w==
 
 chartjs-plugin-annotation@^1.0.2:
   version "1.4.0"
-  resolved "https://registry.yarnpkg.com/chartjs-plugin-annotation/-/chartjs-plugin-annotation-1.4.0.tgz#4c84cec1ec838bc09712f3686237866e6c3f4798"
+  resolved "https://registry.npmjs.org/chartjs-plugin-annotation/-/chartjs-plugin-annotation-1.4.0.tgz#4c84cec1ec838bc09712f3686237866e6c3f4798"
   integrity sha512-OC0eGoVvdxTtGGi8mV3Dr+G1YmMhtYYQWqGMb2uWcgcnyiBslaRKPofKwAYWPbh7ABnmQNsNDQLIKPH+XiaZLA==
 
 chartjs-plugin-datalabels@^2.0.0:
   version "2.2.0"
-  resolved "https://registry.yarnpkg.com/chartjs-plugin-datalabels/-/chartjs-plugin-datalabels-2.2.0.tgz#369578e131d743c2e34b5fbe2d3f9335f6639b8f"
+  resolved "https://registry.npmjs.org/chartjs-plugin-datalabels/-/chartjs-plugin-datalabels-2.2.0.tgz#369578e131d743c2e34b5fbe2d3f9335f6639b8f"
   integrity sha512-14ZU30lH7n89oq+A4bWaJPnAG8a7ZTk7dKf48YAzMvJjQtjrgg5Dpk9f+LbjCF6bpx3RAGTeL13IXpKQYyRvlw==
 
 chokidar@^3.6.0:
@@ -1755,13 +1698,6 @@ data-view-byte-offset@^1.0.1:
     es-errors "^1.3.0"
     is-data-view "^1.0.1"
 
-date-fns@^2.0.0:
-  version "2.30.0"
-  resolved "https://registry.yarnpkg.com/date-fns/-/date-fns-2.30.0.tgz#f367e644839ff57894ec6ac480de40cae4b0f4d0"
-  integrity sha512-fnULvOpxnC5/Vg3NCiWelDsLiUc9bRwAPs/+LfTLNvetFCtCTN+yQz15C/fs4AwX1R9K5GLtLfn8QW+dWisaAw==
-  dependencies:
-    "@babel/runtime" "^7.21.0"
-
 date-fns@^4.1.0:
   version "4.1.0"
   resolved "https://registry.yarnpkg.com/date-fns/-/date-fns-4.1.0.tgz#64b3d83fff5aa80438f5b1a633c2e83b8a1c2d14"
@@ -1828,19 +1764,21 @@ doctrine@^3.0.0:
   dependencies:
     esutils "^2.0.2"
 
-dom-walk@^0.1.0:
-  version "0.1.2"
-  resolved "https://registry.yarnpkg.com/dom-walk/-/dom-walk-0.1.2.tgz#0c548bef048f4d1f2a97249002236060daa3fd84"
-  integrity sha512-6QvTW9mrGeIegrFXdtQi9pk7O/nSK6lSdXW2eqUspN5LWD7UTji2Fqw5V2YLjBpHEoU9Xl/eUWNpDeZvoyOv2w==
+dompurify@^3.2.5:
+  version "3.5.1"
+  resolved "https://registry.npmjs.org/dompurify/-/dompurify-3.5.1.tgz#554f0ec067e61a0952c4d922e4a89b0809331558"
+  integrity sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==
+  optionalDependencies:
+    "@types/trusted-types" "^2.0.7"
 
 driver.js@^0.9.8:
   version "0.9.8"
-  resolved "https://registry.yarnpkg.com/driver.js/-/driver.js-0.9.8.tgz#4b327f4537b1c9b9fb19419de86174be821ae32a"
+  resolved "https://registry.npmjs.org/driver.js/-/driver.js-0.9.8.tgz#4b327f4537b1c9b9fb19419de86174be821ae32a"
   integrity sha512-bczjyKdX6XmFyCDkwtRmlaORDwfBk1xXmRO0CAe5VwNQTM98aWaG2LAIiIdTe53iV/B7W5lXlIy2xYtf0JRb7Q==
 
 dunder-proto@^1.0.0, dunder-proto@^1.0.1:
   version "1.0.1"
-  resolved "https://registry.yarnpkg.com/dunder-proto/-/dunder-proto-1.0.1.tgz#d7ae667e1dc83482f8b70fd0f6eefc50da30f58a"
+  resolved "https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz#d7ae667e1dc83482f8b70fd0f6eefc50da30f58a"
   integrity sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==
   dependencies:
     call-bind-apply-helpers "^1.0.1"
@@ -1924,12 +1862,12 @@ es-abstract@^1.17.5, es-abstract@^1.23.2, es-abstract@^1.23.3, es-abstract@^1.23
 
 es-define-property@^1.0.0, es-define-property@^1.0.1:
   version "1.0.1"
-  resolved "https://registry.yarnpkg.com/es-define-property/-/es-define-property-1.0.1.tgz#983eb2f9a6724e9303f61addf011c72e09e0b0fa"
+  resolved "https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz#983eb2f9a6724e9303f61addf011c72e09e0b0fa"
   integrity sha512-e3nRfgfUZ4rNGL232gUgX06QNyyez04KdjFrF+LTRoOXmrOgFKDg4BCdsjW8EnT69eqdYGmRpJwiPVYNrCaW3g==
 
 es-errors@^1.3.0:
   version "1.3.0"
-  resolved "https://registry.yarnpkg.com/es-errors/-/es-errors-1.3.0.tgz#05f75a25dab98e4fb1dcd5e1472c0546d5057c8f"
+  resolved "https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz#05f75a25dab98e4fb1dcd5e1472c0546d5057c8f"
   integrity sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw==
 
 es-iterator-helpers@^1.2.1:
@@ -1955,9 +1893,9 @@ es-iterator-helpers@^1.2.1:
     math-intrinsics "^1.1.0"
 
 es-object-atoms@^1.0.0, es-object-atoms@^1.1.1:
-  version "1.1.1"
-  resolved "https://registry.yarnpkg.com/es-object-atoms/-/es-object-atoms-1.1.1.tgz#1c4f2c4837327597ce69d2ca190a7fdd172338c1"
-  integrity sha512-FGgH2h8zKNim9ljj7dankFPcICIK9Cp5bm+c2gQSYePhpaG5+esrLODihIorn+Pe6FGJzWhXQotPv73jTaldXA==
+  version "1.1.2"
+  resolved "https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz#a2d0b373205724dfa525d23b0c3e1b1ca582c99b"
+  integrity sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw==
   dependencies:
     es-errors "^1.3.0"
 
@@ -2301,11 +2239,6 @@ fastq@^1.6.0:
   dependencies:
     reusify "^1.0.4"
 
-favico.js@^0.3.10:
-  version "0.3.10"
-  resolved "https://registry.yarnpkg.com/favico.js/-/favico.js-0.3.10.tgz#80586e27a117f24a8d51c18a99bdc714d4339301"
-  integrity sha512-S5KvqAOczRjlyjQPPZPSlUEybBkfBgKosY/pzTIxkvKgigB+DkITvIEI70dxQarbv4PZ+UD77QzquCAcU/6LHQ==
-
 fdir@^6.5.0:
   version "6.5.0"
   resolved "https://registry.yarnpkg.com/fdir/-/fdir-6.5.0.tgz#ed2ab967a331ade62f18d077dae192684d50d350"
@@ -2341,9 +2274,9 @@ find-yarn-workspace-root@^2.0.0:
     micromatch "^4.0.2"
 
 flag-icons@^7.5.0:
-  version "7.5.0"
-  resolved "https://registry.yarnpkg.com/flag-icons/-/flag-icons-7.5.0.tgz#66462df3e8bc5ef3a283322a46bb9dde1b290505"
-  integrity sha512-kd+MNXviFIg5hijH766tt+3x76ele1AXlo4zDdCxIvqWZhKt4T83bOtxUOOMlTx/EcFdUMH5yvQgYlFh1EqqFg==
+  version "7.6.0"
+  resolved "https://registry.npmjs.org/flag-icons/-/flag-icons-7.6.0.tgz#79668a719f1ca591002ddda20dbe7e364bb96621"
+  integrity sha512-hir/PsXwr0EESyizKrXJzmkzpLIMf+1vlNKLqAfvdh+bsU94a7LYWTiubkHKqptGoCPzOUGcm6c4PfC9/BaGSQ==
 
 flat-cache@^3.0.4:
   version "3.2.0"
@@ -2413,7 +2346,7 @@ fsevents@~2.3.2, fsevents@~2.3.3:
 
 function-bind@^1.1.2:
   version "1.1.2"
-  resolved "https://registry.yarnpkg.com/function-bind/-/function-bind-1.1.2.tgz#2c02d864d97f3ea6c8830c464cbd11ab6eab7a1c"
+  resolved "https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz#2c02d864d97f3ea6c8830c464cbd11ab6eab7a1c"
   integrity sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA==
 
 function.prototype.name@^1.1.6, function.prototype.name@^1.1.8:
@@ -2456,7 +2389,7 @@ get-intrinsic@^1.2.4, get-intrinsic@^1.2.5, get-intrinsic@^1.2.6, get-intrinsic@
 
 get-proto@^1.0.0, get-proto@^1.0.1:
   version "1.0.1"
-  resolved "https://registry.yarnpkg.com/get-proto/-/get-proto-1.0.1.tgz#150b3f2743869ef3e851ec0c49d15b1d14d00ee1"
+  resolved "https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz#150b3f2743869ef3e851ec0c49d15b1d14d00ee1"
   integrity sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==
   dependencies:
     dunder-proto "^1.0.1"
@@ -2497,14 +2430,6 @@ glob@^7.1.3:
     once "^1.3.0"
     path-is-absolute "^1.0.0"
 
-global@^4.3.1, global@^4.4.0, global@~4.4.0:
-  version "4.4.0"
-  resolved "https://registry.yarnpkg.com/global/-/global-4.4.0.tgz#3e7b105179006a323ed71aafca3e9c57a5cc6406"
-  integrity sha512-wv/LAoHdRE3BeTGz53FAamhGlPLhlssK45usmGFThIi4XqnBmjKQ16u+RNbP7WvigRZDxUsM0J3gcQ5yicaL0w==
-  dependencies:
-    min-document "^2.19.0"
-    process "^0.11.10"
-
 globals@^13.19.0, globals@^13.24.0:
   version "13.24.0"
   resolved "https://registry.yarnpkg.com/globals/-/globals-13.24.0.tgz#8432a19d78ce0c1e833949c36adb345400bb1171"
@@ -2527,7 +2452,7 @@ globalthis@^1.0.4:
 
 gopd@^1.0.1, gopd@^1.2.0:
   version "1.2.0"
-  resolved "https://registry.yarnpkg.com/gopd/-/gopd-1.2.0.tgz#89f56b8217bdbc8802bd299df6d7f1081d7e51a1"
+  resolved "https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz#89f56b8217bdbc8802bd299df6d7f1081d7e51a1"
   integrity sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==
 
 graceful-fs@^4.1.11, graceful-fs@^4.1.6, graceful-fs@^4.2.0:
@@ -2571,27 +2496,22 @@ has-proto@^1.2.0:
 
 has-symbols@^1.0.3, has-symbols@^1.1.0:
   version "1.1.0"
-  resolved "https://registry.yarnpkg.com/has-symbols/-/has-symbols-1.1.0.tgz#fc9c6a783a084951d0b971fe1018de813707a338"
+  resolved "https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz#fc9c6a783a084951d0b971fe1018de813707a338"
   integrity sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ==
 
 has-tostringtag@^1.0.2:
   version "1.0.2"
-  resolved "https://registry.yarnpkg.com/has-tostringtag/-/has-tostringtag-1.0.2.tgz#2cdc42d40bef2e5b4eeab7c01a73c54ce7ab5abc"
+  resolved "https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz#2cdc42d40bef2e5b4eeab7c01a73c54ce7ab5abc"
   integrity sha512-NqADB8VjPFLM2V0VvHUewwwsw0ZWBaIdgo+ieHtK3hasLz4qeCRjYcqfB6AQrBggRKppKF8L52/VqdVsO47Dlw==
   dependencies:
     has-symbols "^1.0.3"
 
 hasown@^2.0.2:
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/hasown/-/hasown-2.0.3.tgz#5e5c2b15b60370a4c7930c383dfb76bf17bc403c"
-  integrity sha512-ej4AhfhfL2Q2zpMmLo7U1Uv9+PyhIZpgQLGT1F9miIGmiCJIoCgSmczFdrc97mWT4kVY72KA+WnnhJ5pghSvSg==
+  version "2.0.4"
+  resolved "https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz#8c62d8cb90beb2aad5d0a5b67581ad9854c3f003"
+  integrity sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==
   dependencies:
     function-bind "^1.1.2"
-
-highlight.js@^11.0:
-  version "11.11.1"
-  resolved "https://registry.yarnpkg.com/highlight.js/-/highlight.js-11.11.1.tgz#fca06fa0e5aeecf6c4d437239135fabc15213585"
-  integrity sha512-Xwwo44whKBVCYoliBQwaPvtd/2tYFkRQtXDWj1nackaV2JPXx3L0+Jvd8/qCJ2p+ML0/XVkJ2q+Mr+UVdpJK5w==
 
 hookable@^5.5.3:
   version "5.5.3"
@@ -2620,11 +2540,6 @@ imurmurhash@^0.1.4:
   version "0.1.4"
   resolved "https://registry.yarnpkg.com/imurmurhash/-/imurmurhash-0.1.4.tgz#9218b9b2b928a238b13dc4fb6b6d576f231453ea"
   integrity sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==
-
-individual@^2.0.0:
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/individual/-/individual-2.0.0.tgz#833b097dad23294e76117a98fb38e0d9ad61bb97"
-  integrity sha512-pWt8hBCqJsUWI/HtcfWod7+N9SgAqyPEaF7JQjwzjn5vGrpg6aQ5qeAFQ7dx//UH4J1O+7xqew+gCeeFt6xN/g==
 
 inflight@^1.0.4:
   version "1.0.6"
@@ -2735,11 +2650,6 @@ is-finalizationregistry@^1.1.0:
   integrity sha512-1pC6N8qWJbWoPtEjgcL2xyhQOP491EQjeUo3qTKcmV8YSDDJrOepfG8pcC7h/QgnQHYSv0mJ3Z/ZWxmatVrysg==
   dependencies:
     call-bound "^1.0.3"
-
-is-function@^1.0.1:
-  version "1.0.2"
-  resolved "https://registry.yarnpkg.com/is-function/-/is-function-1.0.2.tgz#4f097f30abf6efadac9833b17ca5dc03f8144e08"
-  integrity sha512-lw7DUp0aWXYg+CBCN+JKkcE0Q2RayZnSvnZBlwgxHBQhqt5pZNVy4Ri7H9GmmXkdu7LUthszM+Tor1u/2iBcpQ==
 
 is-generator-function@^1.0.10:
   version "1.1.2"
@@ -2956,11 +2866,6 @@ jsonify@^0.0.1:
     object.assign "^4.1.4"
     object.values "^1.1.6"
 
-keycode@^2.2.0:
-  version "2.2.1"
-  resolved "https://registry.yarnpkg.com/keycode/-/keycode-2.2.1.tgz#09c23b2be0611d26117ea2501c2c391a01f39eff"
-  integrity sha512-Rdgz9Hl9Iv4QKi8b0OlCRQEzp4AgVxyCtz5S/+VIHezDmrDhkp2N2TqBWOLz0/gbeREXOOiI9/4b8BY9uw2vFg==
-
 keyv@^4.5.3:
   version "4.5.4"
   resolved "https://registry.yarnpkg.com/keyv/-/keyv-4.5.4.tgz#a879a99e29452f942439f2a405e3af8b31d4de93"
@@ -3007,12 +2912,17 @@ locate-path@^6.0.0:
   dependencies:
     p-locate "^5.0.0"
 
+lodash-es@^4.18.1:
+  version "4.18.1"
+  resolved "https://registry.npmjs.org/lodash-es/-/lodash-es-4.18.1.tgz#b962eeb80d9d983a900bf342961fb7418ca10b1d"
+  integrity sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==
+
 lodash.merge@^4.6.2:
   version "4.6.2"
   resolved "https://registry.yarnpkg.com/lodash.merge/-/lodash.merge-4.6.2.tgz#558aa53b43b661e1925a0afdfa36a9a1085fe57a"
   integrity sha512-0KpjqXRVvrYyCsX1swR/XTK0va6VQkQM6MNo7PqW77ByjAhoARA8EfrP1N4+KlKj8YS0ZUCtRT/YUuhyYDujIQ==
 
-lodash@^4.17.10, lodash@^4.17.11, lodash@^4.17.20, lodash@^4.17.21:
+lodash@^4.17.21:
   version "4.18.1"
   resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.18.1.tgz#ff2b66c1f6326d59513de2407bf881439812771c"
   integrity sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==
@@ -3024,15 +2934,6 @@ loose-envify@^1.4.0:
   dependencies:
     js-tokens "^3.0.0 || ^4.0.0"
 
-m3u8-parser@4.8.0:
-  version "4.8.0"
-  resolved "https://registry.yarnpkg.com/m3u8-parser/-/m3u8-parser-4.8.0.tgz#4a2d591fdf6f2579d12a327081198df8af83083d"
-  integrity sha512-UqA2a/Pw3liR6Df3gwxrqghCP17OpPlQj6RBPLYygf/ZSQ4MoSgvdvhvt35qV+3NaaA0FSZx93Ix+2brT1U7cA==
-  dependencies:
-    "@babel/runtime" "^7.12.5"
-    "@videojs/vhs-utils" "^3.0.5"
-    global "^4.4.0"
-
 magic-string@^0.30.21:
   version "0.30.21"
   resolved "https://registry.yarnpkg.com/magic-string/-/magic-string-0.30.21.tgz#56763ec09a0fa8091df27879fd94d19078c00d91"
@@ -3042,7 +2943,7 @@ magic-string@^0.30.21:
 
 math-intrinsics@^1.1.0:
   version "1.1.0"
-  resolved "https://registry.yarnpkg.com/math-intrinsics/-/math-intrinsics-1.1.0.tgz#a0dd74be81e2aa5c2f27e65ce283605ee4e2b7f9"
+  resolved "https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz#a0dd74be81e2aa5c2f27e65ce283605ee4e2b7f9"
   integrity sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==
 
 micromatch@^4.0.2:
@@ -3065,13 +2966,6 @@ mime-types@^2.1.12:
   dependencies:
     mime-db "1.52.0"
 
-min-document@^2.19.0:
-  version "2.19.2"
-  resolved "https://registry.yarnpkg.com/min-document/-/min-document-2.19.2.tgz#f95db44639eaae3ac8ea85ae6809ae85ff7e3b81"
-  integrity sha512-8S5I8db/uZN8r9HSLFVWPdJCvYOejMcEC82VIzNUc6Zkklf/d1gg2psfE79/vyhWOj4+J8MtwmoOz3TmvaGu5A==
-  dependencies:
-    dom-walk "^0.1.0"
-
 minimatch@^3.0.5, minimatch@^3.1.1, minimatch@^3.1.2:
   version "3.1.5"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-3.1.5.tgz#580c88f8d5445f2bd6aa8f3cadefa0de79fbd69e"
@@ -3089,16 +2983,6 @@ mitt@^3.0.1:
   resolved "https://registry.yarnpkg.com/mitt/-/mitt-3.0.1.tgz#ea36cf0cc30403601ae074c8f77b7092cdab36d1"
   integrity sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw==
 
-mpd-parser@0.22.1, mpd-parser@^0.22.1:
-  version "0.22.1"
-  resolved "https://registry.yarnpkg.com/mpd-parser/-/mpd-parser-0.22.1.tgz#bc2bf7d3e56368e4b0121035b055675401871521"
-  integrity sha512-fwBebvpyPUU8bOzvhX0VQZgSohncbgYwUyJJoTSNpmy7ccD2ryiCvM7oRkn/xQH5cv73/xU7rJSNCLjdGFor0Q==
-  dependencies:
-    "@babel/runtime" "^7.12.5"
-    "@videojs/vhs-utils" "^3.0.5"
-    "@xmldom/xmldom" "^0.8.3"
-    global "^4.4.0"
-
 mrmime@^2.0.0:
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/mrmime/-/mrmime-2.0.1.tgz#bc3e87f7987853a54c9850eeb1f1078cd44adddc"
@@ -3108,14 +2992,6 @@ ms@^2.1.1, ms@^2.1.3:
   version "2.1.3"
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
-
-mux.js@6.0.1:
-  version "6.0.1"
-  resolved "https://registry.yarnpkg.com/mux.js/-/mux.js-6.0.1.tgz#65ce0f7a961d56c006829d024d772902d28c7755"
-  integrity sha512-22CHb59rH8pWGcPGW5Og7JngJ9s+z4XuSlYvnxhLuc58cA1WqGDQPzuG8I+sPm1/p0CdgpzVTaKW408k5DNn8w==
-  dependencies:
-    "@babel/runtime" "^7.11.2"
-    global "^4.4.0"
 
 nanoid@^3.1.30, nanoid@^3.3.11:
   version "3.3.11"
@@ -3354,13 +3230,6 @@ pinia@^3.0.4:
   dependencies:
     "@vue/devtools-api" "^7.7.7"
 
-pkcs7@^1.0.4:
-  version "1.0.4"
-  resolved "https://registry.yarnpkg.com/pkcs7/-/pkcs7-1.0.4.tgz#6090b9e71160dabf69209d719cbafa538b00a1cb"
-  integrity sha512-afRERtHn54AlwaF2/+LFszyAANTCggGilmcmILUzEjvs3XgFZT+xE6+QWQcAGmu4xajy+Xtj7acLOPdx5/eXWQ==
-  dependencies:
-    "@babel/runtime" "^7.5.5"
-
 possible-typed-array-names@^1.0.0:
   version "1.1.0"
   resolved "https://registry.yarnpkg.com/possible-typed-array-names/-/possible-typed-array-names-1.1.0.tgz#93e3582bc0e5426586d9d07b79ee40fc841de4ae"
@@ -3392,11 +3261,6 @@ prelude-ls@^1.2.1:
   version "1.2.1"
   resolved "https://registry.yarnpkg.com/prelude-ls/-/prelude-ls-1.2.1.tgz#debc6489d7a6e6b0e7611888cec880337d316396"
   integrity sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==
-
-process@^0.11.10:
-  version "0.11.10"
-  resolved "https://registry.yarnpkg.com/process/-/process-0.11.10.tgz#7332300e840161bda3e69a1d1d91a7d4bc16f182"
-  integrity sha512-cdGef/drWFoydD1JsMzuFf8100nZl+GT+yacc2bEced5f9Rjk4z+WtFUTBu9PhOi9j/jfmBPu0mMEY4wIdAF8A==
 
 prop-types@^15.8.1:
   version "15.8.1"
@@ -3557,13 +3421,6 @@ run-parallel@^1.1.9:
   dependencies:
     queue-microtask "^1.2.2"
 
-rust-result@^1.0.0:
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/rust-result/-/rust-result-1.0.0.tgz#34c75b2e6dc39fe5875e5bdec85b5e0f91536f72"
-  integrity sha512-6cJzSBU+J/RJCF063onnQf0cDUOHs9uZI1oroSGnHOph+CQTIJ5Pp2hK5kEQq1+7yE/EEWfulSNXAQ2jikPthA==
-  dependencies:
-    individual "^2.0.0"
-
 safe-array-concat@^1.1.3:
   version "1.1.4"
   resolved "https://registry.yarnpkg.com/safe-array-concat/-/safe-array-concat-1.1.4.tgz#a54cc9b61a57f33b42abad3cbdda3a2b38cc5719"
@@ -3574,13 +3431,6 @@ safe-array-concat@^1.1.3:
     get-intrinsic "^1.3.0"
     has-symbols "^1.1.0"
     isarray "^2.0.5"
-
-safe-json-parse@4.0.0:
-  version "4.0.0"
-  resolved "https://registry.yarnpkg.com/safe-json-parse/-/safe-json-parse-4.0.0.tgz#7c0f578cfccd12d33a71c0e05413e2eca171eaac"
-  integrity sha512-RjZPPHugjK0TOzFrLZ8inw44s9bKox99/0AZW9o/BEQVrJfhI+fIHMErnPyRa89/yRXUUr93q+tiN6zhoVV4wQ==
-  dependencies:
-    rust-result "^1.0.0"
 
 safe-push-apply@^1.0.0:
   version "1.0.0"
@@ -3719,7 +3569,7 @@ slash@^2.0.0:
 
 sortablejs@1.14.0:
   version "1.14.0"
-  resolved "https://registry.yarnpkg.com/sortablejs/-/sortablejs-1.14.0.tgz#6d2e17ccbdb25f464734df621d4f35d4ab35b3d8"
+  resolved "https://registry.npmjs.org/sortablejs/-/sortablejs-1.14.0.tgz#6d2e17ccbdb25f464734df621d4f35d4ab35b3d8"
   integrity sha512-pBXvQCs5/33fdN1/39pPL0NZF20LeRbLQ5jtnheIPN9JQAaufGjKdWduZn4U7wCtVuzKhmRkI0DFYHYRbB2H1w==
 
 "source-map-js@>=0.6.2 <2.0.0", source-map-js@^1.2.1:
@@ -3851,13 +3701,8 @@ text-table@^0.2.0:
 
 textarea-caret@^3.1.0:
   version "3.1.0"
-  resolved "https://registry.yarnpkg.com/textarea-caret/-/textarea-caret-3.1.0.tgz#5d5a35bb035fd06b2ff0e25d5359e97f2655087f"
+  resolved "https://registry.npmjs.org/textarea-caret/-/textarea-caret-3.1.0.tgz#5d5a35bb035fd06b2ff0e25d5359e97f2655087f"
   integrity sha512-cXAvzO9pP5CGa6NKx0WYHl+8CHKZs8byMkt3PCJBCmq2a34YA9pO1NrQET5pzeqnBjBdToF5No4rrmkDUgQC2Q==
-
-tiny-emitter@^2.1.0:
-  version "2.1.0"
-  resolved "https://registry.yarnpkg.com/tiny-emitter/-/tiny-emitter-2.1.0.tgz#1d1a56edfc51c43e863cbb5382a72330e3555423"
-  integrity sha512-NB6Dk1A9xgQPMoGqC5CVXn123gWyte215ONT5Pp5a0yt4nlEoO1ZWeCwpncaekPHXO60i47ihFnZPiRPjRMq4Q==
 
 tinyglobby@^0.2.15:
   version "0.2.16"
@@ -3869,7 +3714,7 @@ tinyglobby@^0.2.15:
 
 tinymce@^5.5.0:
   version "5.10.9"
-  resolved "https://registry.yarnpkg.com/tinymce/-/tinymce-5.10.9.tgz#1dfacb3231c71a688d90ff44a0b3f2e91b3b9edf"
+  resolved "https://registry.npmjs.org/tinymce/-/tinymce-5.10.9.tgz#1dfacb3231c71a688d90ff44a0b3f2e91b3b9edf"
   integrity sha512-5bkrors87X9LhYX2xq8GgPHrIgJYHl87YNs+kBcjQ5I3CiUgzo/vFcGvT3MZQ9QHsEeYMhYO6a5CLGGffR8hMg==
 
 tmp@^0.2.4:
@@ -3889,6 +3734,13 @@ totalist@^3.0.0:
   resolved "https://registry.yarnpkg.com/totalist/-/totalist-3.0.1.tgz#ba3a3d600c915b1a97872348f79c127475f6acf8"
   integrity sha512-sf4i37nQ2LBx4m3wB74y+ubopq6W/dIzXg0FDGjsYnZHVa1Da8FH853wlL2gtUhg+xJXjfk3kUZS3BRoQeoQBQ==
 
+trix@^2.1.19:
+  version "2.1.19"
+  resolved "https://registry.npmjs.org/trix/-/trix-2.1.19.tgz#1eb5dfd44a41e6179df5b0c17fdea13d10ae805d"
+  integrity sha512-E7RA3EOeUiUwNJlrF5onIOkqCA06xUU6GmHOVxXyMnGMValrDK3Ce7uaMVgiVUOvVt4mzUERAHAzD10mxoLpOg==
+  dependencies:
+    dompurify "^3.2.5"
+
 tsconfig-paths@^3.15.0:
   version "3.15.0"
   resolved "https://registry.yarnpkg.com/tsconfig-paths/-/tsconfig-paths-3.15.0.tgz#5299ec605e55b1abb23ec939ef15edaf483070d4"
@@ -3898,11 +3750,6 @@ tsconfig-paths@^3.15.0:
     json5 "^1.0.2"
     minimist "^1.2.6"
     strip-bom "^3.0.0"
-
-tslib@^1.9.3:
-  version "1.14.1"
-  resolved "https://registry.yarnpkg.com/tslib/-/tslib-1.14.1.tgz#cf2d38bdc34a134bcaf1091c41f6619e2f672d00"
-  integrity sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg==
 
 tweetnacl@^1.0.3:
   version "1.0.3"
@@ -3996,11 +3843,6 @@ uri-js@^4.2.2:
   dependencies:
     punycode "^2.1.0"
 
-url-toolkit@^2.2.1:
-  version "2.2.5"
-  resolved "https://registry.yarnpkg.com/url-toolkit/-/url-toolkit-2.2.5.tgz#58406b18e12c58803e14624df5e374f638b0f607"
-  integrity sha512-mtN6xk+Nac+oyJ/PrI7tzfmomRVNFIWKUbG8jdYFt52hxbiReFAXIjYskvu64/dvuW71IcB7lV8l0HvZMac6Jg==
-
 util-deprecate@^1.0.2:
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/util-deprecate/-/util-deprecate-1.0.2.tgz#450d4dc9fa70de732762fbd2d4a28981419a0ccf"
@@ -4013,37 +3855,6 @@ v-tooltip@^4.0.0-beta.17, v-tooltip@^4.0.0-beta.2:
   dependencies:
     "@popperjs/core" "^2.11.0"
     vue-resize "^2.0.0-alpha.1"
-
-"video.js@^6 || ^7", video.js@^7.0:
-  version "7.21.7"
-  resolved "https://registry.yarnpkg.com/video.js/-/video.js-7.21.7.tgz#8feccac174c5f202144b2f84138352a81f263dcd"
-  integrity sha512-T2s3WFAht7Zjr2OSJamND9x9Dn2O+Z5WuHGdh8jI5SYh5mkMdVTQ7vSRmA5PYpjXJ2ycch6jpMjkJEIEU2xxqw==
-  dependencies:
-    "@babel/runtime" "^7.12.5"
-    "@videojs/http-streaming" "2.16.3"
-    "@videojs/vhs-utils" "^3.0.4"
-    "@videojs/xhr" "2.6.0"
-    aes-decrypter "3.1.3"
-    global "^4.4.0"
-    keycode "^2.2.0"
-    m3u8-parser "4.8.0"
-    mpd-parser "0.22.1"
-    mux.js "6.0.1"
-    safe-json-parse "4.0.0"
-    videojs-font "3.2.0"
-    videojs-vtt.js "^0.15.5"
-
-videojs-font@3.2.0:
-  version "3.2.0"
-  resolved "https://registry.yarnpkg.com/videojs-font/-/videojs-font-3.2.0.tgz#212c9d3f4e4ec3fa7345167d64316add35e92232"
-  integrity sha512-g8vHMKK2/JGorSfqAZQUmYYNnXmfec4MLhwtEFS+mMs2IDY398GLysy6BH6K+aS1KMNu/xWZ8Sue/X/mdQPliA==
-
-videojs-vtt.js@^0.15.5:
-  version "0.15.5"
-  resolved "https://registry.yarnpkg.com/videojs-vtt.js/-/videojs-vtt.js-0.15.5.tgz#567776eaf2a7a928d88b148a8b401ade2406f2ca"
-  integrity sha512-yZbBxvA7QMYn15Lr/ZfhhLPrNpI/RmCSCqgIff57GC2gIrV5YfyzLfLyZMj0NnZSAz8syB4N0nHXpZg9MyrMOQ==
-  dependencies:
-    global "^4.3.1"
 
 vite-plugin-static-copy@^3.4.0:
   version "3.4.0"
@@ -4071,7 +3882,7 @@ vite@^7.3.1:
 
 vue-cal@^4.10.0:
   version "4.10.2"
-  resolved "https://registry.yarnpkg.com/vue-cal/-/vue-cal-4.10.2.tgz#7539b5673f1f0e3e4baafa0e68fdb220cbe041b3"
+  resolved "https://registry.npmjs.org/vue-cal/-/vue-cal-4.10.2.tgz#7539b5673f1f0e3e4baafa0e68fdb220cbe041b3"
   integrity sha512-VHaoqI2DLGlwo4BGoUKF97PqKdxGFHCilj2co40zraQXucolALDaYNdpSfdP1kO3f+uznuqbEFH3n/SF5fHPpQ==
 
 "vue-eslint-parser@^9.0.0 || ^10.0.0":
@@ -4101,7 +3912,7 @@ vue-eslint-parser@^9.3.2, vue-eslint-parser@^9.4.3:
 
 vue-resize@^2.0.0-alpha.1:
   version "2.0.0-alpha.1"
-  resolved "https://registry.yarnpkg.com/vue-resize/-/vue-resize-2.0.0-alpha.1.tgz#43eeb79e74febe932b9b20c5c57e0ebc14e2df3a"
+  resolved "https://registry.npmjs.org/vue-resize/-/vue-resize-2.0.0-alpha.1.tgz#43eeb79e74febe932b9b20c5c57e0ebc14e2df3a"
   integrity sha512-7+iqOueLU7uc9NrMfrzbG8hwMqchfVfSzpVlCMeJQe4pyibqyoifDNbKTZvwxZKDvGkB+PdFeKvnGZMoEb8esg==
 
 vue-router@^4.6.0:
@@ -4124,7 +3935,7 @@ vue@^3.5.33:
 
 vuedraggable@^4.1.0:
   version "4.1.0"
-  resolved "https://registry.yarnpkg.com/vuedraggable/-/vuedraggable-4.1.0.tgz#edece68adb8a4d9e06accff9dfc9040e66852270"
+  resolved "https://registry.npmjs.org/vuedraggable/-/vuedraggable-4.1.0.tgz#edece68adb8a4d9e06accff9dfc9040e66852270"
   integrity sha512-FU5HCWBmsf20GpP3eudURW3WdWTKIbEIQxh9/8GE806hydR9qZqRRxRE3RjqX7PkuLuMQG/A7n3cfj9rCEchww==
   dependencies:
     sortablejs "1.14.0"
@@ -4213,8 +4024,3 @@ yocto-queue@^0.1.0:
   version "0.1.0"
   resolved "https://registry.yarnpkg.com/yocto-queue/-/yocto-queue-0.1.0.tgz#0294eb3dee05028d31ee1a5fa2c556a6aaf10a1b"
   integrity sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==
-
-zxcvbn@^4.4.2:
-  version "4.4.2"
-  resolved "https://registry.yarnpkg.com/zxcvbn/-/zxcvbn-4.4.2.tgz#28ec17cf09743edcab056ddd8b1b06262cc73c30"
-  integrity sha512-Bq0B+ixT/DMyG8kgX2xWcI5jUvCwqrMxSFam7m0lAf78nf04hv6lNCsyLYdyYTrCVMqNDY/206K7eExYCeSyUQ==

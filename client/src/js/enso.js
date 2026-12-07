@@ -7,7 +7,6 @@ import axios from 'axios';
 import { createApp } from 'vue';
 import { pinia } from './pinia';
 import { bootstrapStores } from './pinia/bootstrapStores';
-import '../sass/enso.scss';
 import './app';
 
 axios.defaults.paramsSerializer = { serialize: serializeParams };

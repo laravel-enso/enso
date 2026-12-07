@@ -20,7 +20,7 @@
         "laravel-enso/pdf": "^2.0",
         "laravel-enso/tasks": "^2.5",
         "laravel-enso/tutorials": "^5.4",
-        "laravel/framework": "^13.0",
+        "laravel/framework": "^13.20",
         "laravel/horizon": "^5.0",
         "laravel/sanctum": "^4.0",
         "laravel/telescope": "^5.0",
@@ -45,6 +45,9 @@
         "optimize-autoloader": true,
         "preferred-install": "dist",
         "sort-packages": true,
+        "platform": {
+            "php": "8.3.0"
+        },
         "allow-plugins": {
             "php-http/discovery": true,
             "dealerdirect/phpcodesniffer-composer-installer": true
